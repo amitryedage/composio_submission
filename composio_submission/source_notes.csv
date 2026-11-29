@@ -1,0 +1,22 @@
+id,field,value,quote,scope
+33,production_access,vendor_approval,Available to all developers approved for Advertising API access.,Advertising API requires vendor approval
+51,production_access,self_serve_free,Create a free account with DataForSEO,Credentials are free to obtain. Usage may incur charges.
+53,production_access,paid_plan_required,Ahrefs API is available on eligible paid plans.,Production use beyond the limited free test queries
+56,production_access,self_serve_free,Create a free account for direct API access and higher limits,Free initial access is subject to limits
+73,api_type,graphql,Linear’s public API is built using GraphQL.,Public developer API
+76,sandbox_access,self_serve_free,create a free developer account to get an API token and start testing.,Developer testing
+82,production_access,vendor_approval,prior to full Production approval.,Full production. Limited trial access has different terms.
+99,production_access,self_serve_trial,100 free credits to try the API — no card required.,Free trial credits
+13,production_access,self_serve_trial,"For all trial users, there is a default API limit of 50 calls/minute.",Trial API access is subject to limits; specific features may require higher tiers.
+15,production_access,admin_approval,Only Admin users can create API tokens.,An account admin is required for credential issuance.
+20,production_access,admin_approval,The user associated with the API token must have both Compliance Admin and API User roles.,Gladly account roles
+36,production_access,admin_approval,"To manage API keys, you must have an Owner, Admin, or Manager role on your Klaviyo account.",Private API key management only
+68,production_access,admin_approval,"To create a service account or API keys for an organization, you must have Organization Owner access to that organization.",Organization-scoped credentials only
+52,production_access,self_serve_trial,Access to the Data API is available during the 14-day SE Ranking trial,Data API trial access
+58,api_type,cli,$ sherlock --help,Documented local command-line entry point
+55,existing_mcp,official,The hosted Apify MCP server at https://mcp.apify.com,Hosted endpoint documented by Apify
+61,existing_mcp,official,The GitHub MCP Server connects AI tools directly to GitHub's platform.,Publisher-maintained repository
+64,existing_mcp,official,Cloudflare runs a catalog of managed remote MCP servers,Managed endpoints
+65,existing_mcp,official,The Supabase MCP server provides tools organized into feature groups.,Hosted project tooling
+75,existing_mcp,official,Connecting to Asana's MCP Server,Publisher's developer guide
+81,sandbox_access,free_sandbox,"A sample test API key is included in all the examples here, so you can test any example right away.",Documentation examples only

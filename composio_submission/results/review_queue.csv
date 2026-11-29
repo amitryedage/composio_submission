@@ -1,0 +1,802 @@
+id,name,field,reason,sources
+1,Salesforce,credential_path,Insufficient evidence in retrieved sources,https://www.salesforce.com/in/?ir=1&bc=OTH | https://developer.salesforce.com/docs/platform/mobile-sdk/guide/oauth-intro-flow.html | https://developer.salesforce.com/docs/platform/api-rest/guide/intro-rest.html
+1,Salesforce,sandbox_access,Insufficient evidence in retrieved sources,https://www.salesforce.com/in/?ir=1&bc=OTH | https://developer.salesforce.com/docs/platform/mobile-sdk/guide/oauth-intro-flow.html | https://developer.salesforce.com/docs/platform/api-rest/guide/intro-rest.html
+1,Salesforce,production_access,Insufficient evidence in retrieved sources,https://www.salesforce.com/in/?ir=1&bc=OTH | https://developer.salesforce.com/docs/platform/mobile-sdk/guide/oauth-intro-flow.html | https://developer.salesforce.com/docs/platform/api-rest/guide/intro-rest.html
+1,Salesforce,api_breadth,Insufficient evidence in retrieved sources,https://www.salesforce.com/in/?ir=1&bc=OTH | https://developer.salesforce.com/docs/platform/mobile-sdk/guide/oauth-intro-flow.html | https://developer.salesforce.com/docs/platform/api-rest/guide/intro-rest.html
+1,Salesforce,existing_mcp,Insufficient evidence in retrieved sources,https://www.salesforce.com/in/?ir=1&bc=OTH | https://developer.salesforce.com/docs/platform/mobile-sdk/guide/oauth-intro-flow.html | https://developer.salesforce.com/docs/platform/api-rest/guide/intro-rest.html
+1,Salesforce,main_blocker,Insufficient evidence in retrieved sources,https://www.salesforce.com/in/?ir=1&bc=OTH | https://developer.salesforce.com/docs/platform/mobile-sdk/guide/oauth-intro-flow.html | https://developer.salesforce.com/docs/platform/api-rest/guide/intro-rest.html
+1,Salesforce,buildability,Insufficient evidence in retrieved sources,https://www.salesforce.com/in/?ir=1&bc=OTH | https://developer.salesforce.com/docs/platform/mobile-sdk/guide/oauth-intro-flow.html | https://developer.salesforce.com/docs/platform/api-rest/guide/intro-rest.html
+2,HubSpot,one_liner,Insufficient evidence in retrieved sources,https://www.hubspot.com/ | https://developers.hubspot.com/docs/apps/developer-platform/build-apps/authentication/overview
+2,HubSpot,credential_path,Insufficient evidence in retrieved sources,https://www.hubspot.com/ | https://developers.hubspot.com/docs/apps/developer-platform/build-apps/authentication/overview
+2,HubSpot,sandbox_access,Insufficient evidence in retrieved sources,https://www.hubspot.com/ | https://developers.hubspot.com/docs/apps/developer-platform/build-apps/authentication/overview
+2,HubSpot,production_access,Insufficient evidence in retrieved sources,https://www.hubspot.com/ | https://developers.hubspot.com/docs/apps/developer-platform/build-apps/authentication/overview
+2,HubSpot,api_type,Insufficient evidence in retrieved sources,https://www.hubspot.com/ | https://developers.hubspot.com/docs/apps/developer-platform/build-apps/authentication/overview
+2,HubSpot,api_breadth,Insufficient evidence in retrieved sources,https://www.hubspot.com/ | https://developers.hubspot.com/docs/apps/developer-platform/build-apps/authentication/overview
+2,HubSpot,existing_mcp,Insufficient evidence in retrieved sources,https://www.hubspot.com/ | https://developers.hubspot.com/docs/apps/developer-platform/build-apps/authentication/overview
+2,HubSpot,main_blocker,Insufficient evidence in retrieved sources,https://www.hubspot.com/ | https://developers.hubspot.com/docs/apps/developer-platform/build-apps/authentication/overview
+2,HubSpot,buildability,Insufficient evidence in retrieved sources,https://www.hubspot.com/ | https://developers.hubspot.com/docs/apps/developer-platform/build-apps/authentication/overview
+3,Pipedrive,credential_path,Insufficient evidence in retrieved sources,https://pipedrive.readme.io/docs/core-api-concepts-authentication | https://www.pipedrive.com/
+3,Pipedrive,sandbox_access,Insufficient evidence in retrieved sources,https://pipedrive.readme.io/docs/core-api-concepts-authentication | https://www.pipedrive.com/
+3,Pipedrive,production_access,Insufficient evidence in retrieved sources,https://pipedrive.readme.io/docs/core-api-concepts-authentication | https://www.pipedrive.com/
+3,Pipedrive,api_type,Insufficient evidence in retrieved sources,https://pipedrive.readme.io/docs/core-api-concepts-authentication | https://www.pipedrive.com/
+3,Pipedrive,api_breadth,Insufficient evidence in retrieved sources,https://pipedrive.readme.io/docs/core-api-concepts-authentication | https://www.pipedrive.com/
+3,Pipedrive,existing_mcp,Insufficient evidence in retrieved sources,https://pipedrive.readme.io/docs/core-api-concepts-authentication | https://www.pipedrive.com/
+3,Pipedrive,main_blocker,Insufficient evidence in retrieved sources,https://pipedrive.readme.io/docs/core-api-concepts-authentication | https://www.pipedrive.com/
+3,Pipedrive,buildability,Insufficient evidence in retrieved sources,https://pipedrive.readme.io/docs/core-api-concepts-authentication | https://www.pipedrive.com/
+4,Attio,sandbox_access,Insufficient evidence in retrieved sources,https://docs.attio.com/rest-api/guides/authentication | https://attio.com
+4,Attio,production_access,Insufficient evidence in retrieved sources,https://docs.attio.com/rest-api/guides/authentication | https://attio.com
+4,Attio,api_breadth,Insufficient evidence in retrieved sources,https://docs.attio.com/rest-api/guides/authentication | https://attio.com
+4,Attio,existing_mcp,Insufficient evidence in retrieved sources,https://docs.attio.com/rest-api/guides/authentication | https://attio.com
+4,Attio,main_blocker,Insufficient evidence in retrieved sources,https://docs.attio.com/rest-api/guides/authentication | https://attio.com
+4,Attio,buildability,Insufficient evidence in retrieved sources,https://docs.attio.com/rest-api/guides/authentication | https://attio.com
+5,Twenty,sandbox_access,Insufficient evidence in retrieved sources,https://docs.twenty.com/developers/extend/api | https://twenty.com
+5,Twenty,production_access,Insufficient evidence in retrieved sources,https://docs.twenty.com/developers/extend/api | https://twenty.com
+5,Twenty,api_type,Insufficient evidence in retrieved sources,https://docs.twenty.com/developers/extend/api | https://twenty.com
+5,Twenty,api_breadth,Insufficient evidence in retrieved sources,https://docs.twenty.com/developers/extend/api | https://twenty.com
+5,Twenty,existing_mcp,Insufficient evidence in retrieved sources,https://docs.twenty.com/developers/extend/api | https://twenty.com
+5,Twenty,main_blocker,Insufficient evidence in retrieved sources,https://docs.twenty.com/developers/extend/api | https://twenty.com
+5,Twenty,buildability,Insufficient evidence in retrieved sources,https://docs.twenty.com/developers/extend/api | https://twenty.com
+6,Podio,one_liner,Insufficient evidence in retrieved sources,https://developers.podio.com/authentication | https://podio.com
+6,Podio,credential_path,Insufficient evidence in retrieved sources,https://developers.podio.com/authentication | https://podio.com
+6,Podio,sandbox_access,Insufficient evidence in retrieved sources,https://developers.podio.com/authentication | https://podio.com
+6,Podio,production_access,Insufficient evidence in retrieved sources,https://developers.podio.com/authentication | https://podio.com
+6,Podio,api_type,Insufficient evidence in retrieved sources,https://developers.podio.com/authentication | https://podio.com
+6,Podio,api_breadth,Insufficient evidence in retrieved sources,https://developers.podio.com/authentication | https://podio.com
+6,Podio,existing_mcp,Insufficient evidence in retrieved sources,https://developers.podio.com/authentication | https://podio.com
+6,Podio,main_blocker,Insufficient evidence in retrieved sources,https://developers.podio.com/authentication | https://podio.com
+6,Podio,buildability,Insufficient evidence in retrieved sources,https://developers.podio.com/authentication | https://podio.com
+7,Zoho CRM,credential_path,Insufficient evidence in retrieved sources,https://www.zoho.com/crm/developer/docs/api/v8/oauth-overview.html | https://www.zoho.com/en-in/crm/
+7,Zoho CRM,sandbox_access,Insufficient evidence in retrieved sources,https://www.zoho.com/crm/developer/docs/api/v8/oauth-overview.html | https://www.zoho.com/en-in/crm/
+7,Zoho CRM,production_access,Insufficient evidence in retrieved sources,https://www.zoho.com/crm/developer/docs/api/v8/oauth-overview.html | https://www.zoho.com/en-in/crm/
+7,Zoho CRM,api_type,Insufficient evidence in retrieved sources,https://www.zoho.com/crm/developer/docs/api/v8/oauth-overview.html | https://www.zoho.com/en-in/crm/
+7,Zoho CRM,api_breadth,Insufficient evidence in retrieved sources,https://www.zoho.com/crm/developer/docs/api/v8/oauth-overview.html | https://www.zoho.com/en-in/crm/
+7,Zoho CRM,existing_mcp,Insufficient evidence in retrieved sources,https://www.zoho.com/crm/developer/docs/api/v8/oauth-overview.html | https://www.zoho.com/en-in/crm/
+7,Zoho CRM,main_blocker,Insufficient evidence in retrieved sources,https://www.zoho.com/crm/developer/docs/api/v8/oauth-overview.html | https://www.zoho.com/en-in/crm/
+7,Zoho CRM,buildability,Insufficient evidence in retrieved sources,https://www.zoho.com/crm/developer/docs/api/v8/oauth-overview.html | https://www.zoho.com/en-in/crm/
+8,Close,credential_path,Insufficient evidence in retrieved sources,https://close.com | https://developer.close.com | https://developer.close.com/api/overview/api-key-authentication
+8,Close,sandbox_access,Insufficient evidence in retrieved sources,https://close.com | https://developer.close.com | https://developer.close.com/api/overview/api-key-authentication
+8,Close,production_access,Insufficient evidence in retrieved sources,https://close.com | https://developer.close.com | https://developer.close.com/api/overview/api-key-authentication
+8,Close,api_breadth,Insufficient evidence in retrieved sources,https://close.com | https://developer.close.com | https://developer.close.com/api/overview/api-key-authentication
+8,Close,existing_mcp,Insufficient evidence in retrieved sources,https://close.com | https://developer.close.com | https://developer.close.com/api/overview/api-key-authentication
+8,Close,main_blocker,Insufficient evidence in retrieved sources,https://close.com | https://developer.close.com | https://developer.close.com/api/overview/api-key-authentication
+8,Close,buildability,Insufficient evidence in retrieved sources,https://close.com | https://developer.close.com | https://developer.close.com/api/overview/api-key-authentication
+9,Copper,credential_path,Insufficient evidence in retrieved sources,https://developer.copper.com | https://www.copper.com:443/
+9,Copper,auth_methods,Insufficient evidence in retrieved sources,https://developer.copper.com | https://www.copper.com:443/
+9,Copper,sandbox_access,Insufficient evidence in retrieved sources,https://developer.copper.com | https://www.copper.com:443/
+9,Copper,production_access,Insufficient evidence in retrieved sources,https://developer.copper.com | https://www.copper.com:443/
+9,Copper,api_type,Insufficient evidence in retrieved sources,https://developer.copper.com | https://www.copper.com:443/
+9,Copper,api_breadth,Insufficient evidence in retrieved sources,https://developer.copper.com | https://www.copper.com:443/
+9,Copper,existing_mcp,Insufficient evidence in retrieved sources,https://developer.copper.com | https://www.copper.com:443/
+9,Copper,main_blocker,Insufficient evidence in retrieved sources,https://developer.copper.com | https://www.copper.com:443/
+9,Copper,buildability,Insufficient evidence in retrieved sources,https://developer.copper.com | https://www.copper.com:443/
+10,DealCloud,one_liner,Insufficient evidence in retrieved sources,https://api.docs.dealcloud.com | https://api.docs.dealcloud.com/mcp/authentication | https://api.docs.dealcloud.com/sdk/csharp/authentication
+10,DealCloud,credential_path,Insufficient evidence in retrieved sources,https://api.docs.dealcloud.com | https://api.docs.dealcloud.com/mcp/authentication | https://api.docs.dealcloud.com/sdk/csharp/authentication
+10,DealCloud,sandbox_access,Insufficient evidence in retrieved sources,https://api.docs.dealcloud.com | https://api.docs.dealcloud.com/mcp/authentication | https://api.docs.dealcloud.com/sdk/csharp/authentication
+10,DealCloud,production_access,Insufficient evidence in retrieved sources,https://api.docs.dealcloud.com | https://api.docs.dealcloud.com/mcp/authentication | https://api.docs.dealcloud.com/sdk/csharp/authentication
+10,DealCloud,api_type,Insufficient evidence in retrieved sources,https://api.docs.dealcloud.com | https://api.docs.dealcloud.com/mcp/authentication | https://api.docs.dealcloud.com/sdk/csharp/authentication
+10,DealCloud,api_breadth,Insufficient evidence in retrieved sources,https://api.docs.dealcloud.com | https://api.docs.dealcloud.com/mcp/authentication | https://api.docs.dealcloud.com/sdk/csharp/authentication
+10,DealCloud,existing_mcp,Insufficient evidence in retrieved sources,https://api.docs.dealcloud.com | https://api.docs.dealcloud.com/mcp/authentication | https://api.docs.dealcloud.com/sdk/csharp/authentication
+10,DealCloud,main_blocker,Insufficient evidence in retrieved sources,https://api.docs.dealcloud.com | https://api.docs.dealcloud.com/mcp/authentication | https://api.docs.dealcloud.com/sdk/csharp/authentication
+10,DealCloud,buildability,Insufficient evidence in retrieved sources,https://api.docs.dealcloud.com | https://api.docs.dealcloud.com/mcp/authentication | https://api.docs.dealcloud.com/sdk/csharp/authentication
+11,Zendesk,credential_path,Insufficient evidence in retrieved sources,https://developer.zendesk.com/api-reference/introduction/security-and-auth/ | https://www.zendesk.com/in/#georedirect | https://developer.zendesk.com/api-reference/
+11,Zendesk,sandbox_access,Insufficient evidence in retrieved sources,https://developer.zendesk.com/api-reference/introduction/security-and-auth/ | https://www.zendesk.com/in/#georedirect | https://developer.zendesk.com/api-reference/
+11,Zendesk,production_access,Insufficient evidence in retrieved sources,https://developer.zendesk.com/api-reference/introduction/security-and-auth/ | https://www.zendesk.com/in/#georedirect | https://developer.zendesk.com/api-reference/
+11,Zendesk,api_type,Insufficient evidence in retrieved sources,https://developer.zendesk.com/api-reference/introduction/security-and-auth/ | https://www.zendesk.com/in/#georedirect | https://developer.zendesk.com/api-reference/
+11,Zendesk,api_breadth,Insufficient evidence in retrieved sources,https://developer.zendesk.com/api-reference/introduction/security-and-auth/ | https://www.zendesk.com/in/#georedirect | https://developer.zendesk.com/api-reference/
+11,Zendesk,existing_mcp,Insufficient evidence in retrieved sources,https://developer.zendesk.com/api-reference/introduction/security-and-auth/ | https://www.zendesk.com/in/#georedirect | https://developer.zendesk.com/api-reference/
+11,Zendesk,main_blocker,Insufficient evidence in retrieved sources,https://developer.zendesk.com/api-reference/introduction/security-and-auth/ | https://www.zendesk.com/in/#georedirect | https://developer.zendesk.com/api-reference/
+11,Zendesk,buildability,Insufficient evidence in retrieved sources,https://developer.zendesk.com/api-reference/introduction/security-and-auth/ | https://www.zendesk.com/in/#georedirect | https://developer.zendesk.com/api-reference/
+12,Intercom,credential_path,Insufficient evidence in retrieved sources,https://developers.intercom.com/docs/build-an-integration/learn-more/authentication | https://www.intercom.com/
+12,Intercom,sandbox_access,Insufficient evidence in retrieved sources,https://developers.intercom.com/docs/build-an-integration/learn-more/authentication | https://www.intercom.com/
+12,Intercom,production_access,Insufficient evidence in retrieved sources,https://developers.intercom.com/docs/build-an-integration/learn-more/authentication | https://www.intercom.com/
+12,Intercom,api_type,Insufficient evidence in retrieved sources,https://developers.intercom.com/docs/build-an-integration/learn-more/authentication | https://www.intercom.com/
+12,Intercom,api_breadth,Insufficient evidence in retrieved sources,https://developers.intercom.com/docs/build-an-integration/learn-more/authentication | https://www.intercom.com/
+12,Intercom,existing_mcp,Insufficient evidence in retrieved sources,https://developers.intercom.com/docs/build-an-integration/learn-more/authentication | https://www.intercom.com/
+12,Intercom,main_blocker,Insufficient evidence in retrieved sources,https://developers.intercom.com/docs/build-an-integration/learn-more/authentication | https://www.intercom.com/
+12,Intercom,buildability,Insufficient evidence in retrieved sources,https://developers.intercom.com/docs/build-an-integration/learn-more/authentication | https://www.intercom.com/
+13,Freshdesk,credential_path,Insufficient evidence in retrieved sources,https://developers.freshdesk.com/api/ | https://www.freshworks.com/freshdesk/
+13,Freshdesk,sandbox_access,Insufficient evidence in retrieved sources,https://developers.freshdesk.com/api/ | https://www.freshworks.com/freshdesk/
+13,Freshdesk,api_type,Insufficient evidence in retrieved sources,https://developers.freshdesk.com/api/ | https://www.freshworks.com/freshdesk/
+13,Freshdesk,api_breadth,Insufficient evidence in retrieved sources,https://developers.freshdesk.com/api/ | https://www.freshworks.com/freshdesk/
+13,Freshdesk,existing_mcp,Insufficient evidence in retrieved sources,https://developers.freshdesk.com/api/ | https://www.freshworks.com/freshdesk/
+13,Freshdesk,main_blocker,Insufficient evidence in retrieved sources,https://developers.freshdesk.com/api/ | https://www.freshworks.com/freshdesk/
+13,Freshdesk,buildability,Insufficient evidence in retrieved sources,https://developers.freshdesk.com/api/ | https://www.freshworks.com/freshdesk/
+14,Front,credential_path,Insufficient evidence in retrieved sources,https://dev.frontapp.com/docs/authentication | https://front.com
+14,Front,sandbox_access,Insufficient evidence in retrieved sources,https://dev.frontapp.com/docs/authentication | https://front.com
+14,Front,production_access,Insufficient evidence in retrieved sources,https://dev.frontapp.com/docs/authentication | https://front.com
+14,Front,api_type,Insufficient evidence in retrieved sources,https://dev.frontapp.com/docs/authentication | https://front.com
+14,Front,api_breadth,Insufficient evidence in retrieved sources,https://dev.frontapp.com/docs/authentication | https://front.com
+14,Front,existing_mcp,Insufficient evidence in retrieved sources,https://dev.frontapp.com/docs/authentication | https://front.com
+14,Front,main_blocker,Insufficient evidence in retrieved sources,https://dev.frontapp.com/docs/authentication | https://front.com
+14,Front,buildability,Insufficient evidence in retrieved sources,https://dev.frontapp.com/docs/authentication | https://front.com
+15,Pylon,auth_methods,Insufficient evidence in retrieved sources,https://docs.usepylon.com/pylon-docs/developer/api | https://www.usepylon.com/
+15,Pylon,sandbox_access,Insufficient evidence in retrieved sources,https://docs.usepylon.com/pylon-docs/developer/api | https://www.usepylon.com/
+15,Pylon,api_type,Insufficient evidence in retrieved sources,https://docs.usepylon.com/pylon-docs/developer/api | https://www.usepylon.com/
+15,Pylon,api_breadth,Insufficient evidence in retrieved sources,https://docs.usepylon.com/pylon-docs/developer/api | https://www.usepylon.com/
+15,Pylon,existing_mcp,Insufficient evidence in retrieved sources,https://docs.usepylon.com/pylon-docs/developer/api | https://www.usepylon.com/
+16,LiveAgent,one_liner,Insufficient evidence in retrieved sources,https://support.liveagent.com/840770-Complete-API-reference?r=1 | https://www.liveagent.com/
+16,LiveAgent,credential_path,Insufficient evidence in retrieved sources,https://support.liveagent.com/840770-Complete-API-reference?r=1 | https://www.liveagent.com/
+16,LiveAgent,auth_methods,Insufficient evidence in retrieved sources,https://support.liveagent.com/840770-Complete-API-reference?r=1 | https://www.liveagent.com/
+16,LiveAgent,sandbox_access,Insufficient evidence in retrieved sources,https://support.liveagent.com/840770-Complete-API-reference?r=1 | https://www.liveagent.com/
+16,LiveAgent,production_access,Insufficient evidence in retrieved sources,https://support.liveagent.com/840770-Complete-API-reference?r=1 | https://www.liveagent.com/
+16,LiveAgent,api_breadth,Insufficient evidence in retrieved sources,https://support.liveagent.com/840770-Complete-API-reference?r=1 | https://www.liveagent.com/
+16,LiveAgent,existing_mcp,Insufficient evidence in retrieved sources,https://support.liveagent.com/840770-Complete-API-reference?r=1 | https://www.liveagent.com/
+16,LiveAgent,main_blocker,Insufficient evidence in retrieved sources,https://support.liveagent.com/840770-Complete-API-reference?r=1 | https://www.liveagent.com/
+16,LiveAgent,buildability,Insufficient evidence in retrieved sources,https://support.liveagent.com/840770-Complete-API-reference?r=1 | https://www.liveagent.com/
+17,Plain,credential_path,Insufficient evidence in retrieved sources,https://www.plain.com/docs/graphql/authentication | https://www.plain.com/
+17,Plain,sandbox_access,Insufficient evidence in retrieved sources,https://www.plain.com/docs/graphql/authentication | https://www.plain.com/
+17,Plain,production_access,Insufficient evidence in retrieved sources,https://www.plain.com/docs/graphql/authentication | https://www.plain.com/
+17,Plain,api_breadth,Insufficient evidence in retrieved sources,https://www.plain.com/docs/graphql/authentication | https://www.plain.com/
+17,Plain,existing_mcp,Insufficient evidence in retrieved sources,https://www.plain.com/docs/graphql/authentication | https://www.plain.com/
+17,Plain,main_blocker,Insufficient evidence in retrieved sources,https://www.plain.com/docs/graphql/authentication | https://www.plain.com/
+17,Plain,buildability,Insufficient evidence in retrieved sources,https://www.plain.com/docs/graphql/authentication | https://www.plain.com/
+18,Help Scout,one_liner,Insufficient evidence in retrieved sources,https://developer.helpscout.com/mailbox-api/overview/authentication/ | https://www.helpscout.com/
+18,Help Scout,credential_path,Insufficient evidence in retrieved sources,https://developer.helpscout.com/mailbox-api/overview/authentication/ | https://www.helpscout.com/
+18,Help Scout,auth_methods,Insufficient evidence in retrieved sources,https://developer.helpscout.com/mailbox-api/overview/authentication/ | https://www.helpscout.com/
+18,Help Scout,sandbox_access,Insufficient evidence in retrieved sources,https://developer.helpscout.com/mailbox-api/overview/authentication/ | https://www.helpscout.com/
+18,Help Scout,production_access,Insufficient evidence in retrieved sources,https://developer.helpscout.com/mailbox-api/overview/authentication/ | https://www.helpscout.com/
+18,Help Scout,api_type,Insufficient evidence in retrieved sources,https://developer.helpscout.com/mailbox-api/overview/authentication/ | https://www.helpscout.com/
+18,Help Scout,api_breadth,Insufficient evidence in retrieved sources,https://developer.helpscout.com/mailbox-api/overview/authentication/ | https://www.helpscout.com/
+18,Help Scout,existing_mcp,Insufficient evidence in retrieved sources,https://developer.helpscout.com/mailbox-api/overview/authentication/ | https://www.helpscout.com/
+18,Help Scout,main_blocker,Insufficient evidence in retrieved sources,https://developer.helpscout.com/mailbox-api/overview/authentication/ | https://www.helpscout.com/
+18,Help Scout,buildability,Insufficient evidence in retrieved sources,https://developer.helpscout.com/mailbox-api/overview/authentication/ | https://www.helpscout.com/
+19,Gorgias,one_liner,Insufficient evidence in retrieved sources,https://developers.gorgias.com/reference/authentication | https://www.gorgias.com/
+19,Gorgias,credential_path,Insufficient evidence in retrieved sources,https://developers.gorgias.com/reference/authentication | https://www.gorgias.com/
+19,Gorgias,sandbox_access,Insufficient evidence in retrieved sources,https://developers.gorgias.com/reference/authentication | https://www.gorgias.com/
+19,Gorgias,production_access,Insufficient evidence in retrieved sources,https://developers.gorgias.com/reference/authentication | https://www.gorgias.com/
+19,Gorgias,api_type,Insufficient evidence in retrieved sources,https://developers.gorgias.com/reference/authentication | https://www.gorgias.com/
+19,Gorgias,api_breadth,Insufficient evidence in retrieved sources,https://developers.gorgias.com/reference/authentication | https://www.gorgias.com/
+19,Gorgias,existing_mcp,Insufficient evidence in retrieved sources,https://developers.gorgias.com/reference/authentication | https://www.gorgias.com/
+19,Gorgias,main_blocker,Insufficient evidence in retrieved sources,https://developers.gorgias.com/reference/authentication | https://www.gorgias.com/
+19,Gorgias,buildability,Insufficient evidence in retrieved sources,https://developers.gorgias.com/reference/authentication | https://www.gorgias.com/
+20,Gladly,credential_path,Insufficient evidence in retrieved sources,https://developer.gladly.com/rest/ | https://www.gladly.ai/
+20,Gladly,sandbox_access,Insufficient evidence in retrieved sources,https://developer.gladly.com/rest/ | https://www.gladly.ai/
+20,Gladly,api_breadth,Insufficient evidence in retrieved sources,https://developer.gladly.com/rest/ | https://www.gladly.ai/
+20,Gladly,existing_mcp,Insufficient evidence in retrieved sources,https://developer.gladly.com/rest/ | https://www.gladly.ai/
+21,Slack,credential_path,Insufficient evidence in retrieved sources,https://docs.slack.dev/authentication/ | https://docs.slack.dev/apis/web-api/ | https://slack.com/intl/en-in/ | https://docs.slack.dev/authentication/tokens/ | https://docs.slack.dev/authentication/
+21,Slack,sandbox_access,Insufficient evidence in retrieved sources,https://docs.slack.dev/authentication/ | https://docs.slack.dev/apis/web-api/ | https://slack.com/intl/en-in/ | https://docs.slack.dev/authentication/tokens/ | https://docs.slack.dev/authentication/
+21,Slack,production_access,Insufficient evidence in retrieved sources,https://docs.slack.dev/authentication/ | https://docs.slack.dev/apis/web-api/ | https://slack.com/intl/en-in/ | https://docs.slack.dev/authentication/tokens/ | https://docs.slack.dev/authentication/
+21,Slack,api_breadth,Insufficient evidence in retrieved sources,https://docs.slack.dev/authentication/ | https://docs.slack.dev/apis/web-api/ | https://slack.com/intl/en-in/ | https://docs.slack.dev/authentication/tokens/ | https://docs.slack.dev/authentication/
+21,Slack,existing_mcp,Insufficient evidence in retrieved sources,https://docs.slack.dev/authentication/ | https://docs.slack.dev/apis/web-api/ | https://slack.com/intl/en-in/ | https://docs.slack.dev/authentication/tokens/ | https://docs.slack.dev/authentication/
+21,Slack,main_blocker,Insufficient evidence in retrieved sources,https://docs.slack.dev/authentication/ | https://docs.slack.dev/apis/web-api/ | https://slack.com/intl/en-in/ | https://docs.slack.dev/authentication/tokens/ | https://docs.slack.dev/authentication/
+21,Slack,buildability,Insufficient evidence in retrieved sources,https://docs.slack.dev/authentication/ | https://docs.slack.dev/apis/web-api/ | https://slack.com/intl/en-in/ | https://docs.slack.dev/authentication/tokens/ | https://docs.slack.dev/authentication/
+22,Twilio,one_liner,Insufficient evidence in retrieved sources,https://www.twilio.com:443/docs/usage/requests-to-twilio | https://www.twilio.com/en-us
+22,Twilio,sandbox_access,Insufficient evidence in retrieved sources,https://www.twilio.com:443/docs/usage/requests-to-twilio | https://www.twilio.com/en-us
+22,Twilio,production_access,Insufficient evidence in retrieved sources,https://www.twilio.com:443/docs/usage/requests-to-twilio | https://www.twilio.com/en-us
+22,Twilio,existing_mcp,Insufficient evidence in retrieved sources,https://www.twilio.com:443/docs/usage/requests-to-twilio | https://www.twilio.com/en-us
+22,Twilio,main_blocker,Insufficient evidence in retrieved sources,https://www.twilio.com:443/docs/usage/requests-to-twilio | https://www.twilio.com/en-us
+22,Twilio,buildability,Insufficient evidence in retrieved sources,https://www.twilio.com:443/docs/usage/requests-to-twilio | https://www.twilio.com/en-us
+23,Zoho Cliq,one_liner,Insufficient evidence in retrieved sources,https://www.zoho.com/cliq/help/restapi/v2/ | https://www.zoho.com/cliq/
+23,Zoho Cliq,credential_path,Insufficient evidence in retrieved sources,https://www.zoho.com/cliq/help/restapi/v2/ | https://www.zoho.com/cliq/
+23,Zoho Cliq,sandbox_access,Insufficient evidence in retrieved sources,https://www.zoho.com/cliq/help/restapi/v2/ | https://www.zoho.com/cliq/
+23,Zoho Cliq,production_access,Insufficient evidence in retrieved sources,https://www.zoho.com/cliq/help/restapi/v2/ | https://www.zoho.com/cliq/
+23,Zoho Cliq,api_breadth,Insufficient evidence in retrieved sources,https://www.zoho.com/cliq/help/restapi/v2/ | https://www.zoho.com/cliq/
+23,Zoho Cliq,existing_mcp,Insufficient evidence in retrieved sources,https://www.zoho.com/cliq/help/restapi/v2/ | https://www.zoho.com/cliq/
+23,Zoho Cliq,main_blocker,Insufficient evidence in retrieved sources,https://www.zoho.com/cliq/help/restapi/v2/ | https://www.zoho.com/cliq/
+23,Zoho Cliq,buildability,Insufficient evidence in retrieved sources,https://www.zoho.com/cliq/help/restapi/v2/ | https://www.zoho.com/cliq/
+24,Lark (Larksuite),one_liner,Insufficient evidence in retrieved sources,https://open.larksuite.com/document/server-docs/authentication-management/access-token/tenant_access_token_internal | https://open.larksuite.com
+24,Lark (Larksuite),credential_path,Insufficient evidence in retrieved sources,https://open.larksuite.com/document/server-docs/authentication-management/access-token/tenant_access_token_internal | https://open.larksuite.com
+24,Lark (Larksuite),auth_methods,Insufficient evidence in retrieved sources,https://open.larksuite.com/document/server-docs/authentication-management/access-token/tenant_access_token_internal | https://open.larksuite.com
+24,Lark (Larksuite),sandbox_access,Insufficient evidence in retrieved sources,https://open.larksuite.com/document/server-docs/authentication-management/access-token/tenant_access_token_internal | https://open.larksuite.com
+24,Lark (Larksuite),production_access,Insufficient evidence in retrieved sources,https://open.larksuite.com/document/server-docs/authentication-management/access-token/tenant_access_token_internal | https://open.larksuite.com
+24,Lark (Larksuite),api_type,Insufficient evidence in retrieved sources,https://open.larksuite.com/document/server-docs/authentication-management/access-token/tenant_access_token_internal | https://open.larksuite.com
+24,Lark (Larksuite),api_breadth,Insufficient evidence in retrieved sources,https://open.larksuite.com/document/server-docs/authentication-management/access-token/tenant_access_token_internal | https://open.larksuite.com
+24,Lark (Larksuite),existing_mcp,Insufficient evidence in retrieved sources,https://open.larksuite.com/document/server-docs/authentication-management/access-token/tenant_access_token_internal | https://open.larksuite.com
+24,Lark (Larksuite),main_blocker,Insufficient evidence in retrieved sources,https://open.larksuite.com/document/server-docs/authentication-management/access-token/tenant_access_token_internal | https://open.larksuite.com
+24,Lark (Larksuite),buildability,Insufficient evidence in retrieved sources,https://open.larksuite.com/document/server-docs/authentication-management/access-token/tenant_access_token_internal | https://open.larksuite.com
+25,Pumble,one_liner,Insufficient evidence in retrieved sources,https://pumble.com
+25,Pumble,credential_path,Insufficient evidence in retrieved sources,https://pumble.com
+25,Pumble,auth_methods,Insufficient evidence in retrieved sources,https://pumble.com
+25,Pumble,sandbox_access,Insufficient evidence in retrieved sources,https://pumble.com
+25,Pumble,production_access,Insufficient evidence in retrieved sources,https://pumble.com
+25,Pumble,api_type,Insufficient evidence in retrieved sources,https://pumble.com
+25,Pumble,api_breadth,Insufficient evidence in retrieved sources,https://pumble.com
+25,Pumble,existing_mcp,Insufficient evidence in retrieved sources,https://pumble.com
+25,Pumble,main_blocker,Insufficient evidence in retrieved sources,https://pumble.com
+25,Pumble,buildability,Insufficient evidence in retrieved sources,https://pumble.com
+26,Discord,one_liner,Insufficient evidence in retrieved sources,https://docs.discord.com/developers/topics/oauth2 | https://discord.com | https://raw.githubusercontent.com/discord/discord-api-docs/main/developers/topics/oauth2.mdx
+26,Discord,credential_path,Insufficient evidence in retrieved sources,https://docs.discord.com/developers/topics/oauth2 | https://discord.com | https://raw.githubusercontent.com/discord/discord-api-docs/main/developers/topics/oauth2.mdx
+26,Discord,sandbox_access,Insufficient evidence in retrieved sources,https://docs.discord.com/developers/topics/oauth2 | https://discord.com | https://raw.githubusercontent.com/discord/discord-api-docs/main/developers/topics/oauth2.mdx
+26,Discord,production_access,Insufficient evidence in retrieved sources,https://docs.discord.com/developers/topics/oauth2 | https://discord.com | https://raw.githubusercontent.com/discord/discord-api-docs/main/developers/topics/oauth2.mdx
+26,Discord,api_breadth,Insufficient evidence in retrieved sources,https://docs.discord.com/developers/topics/oauth2 | https://discord.com | https://raw.githubusercontent.com/discord/discord-api-docs/main/developers/topics/oauth2.mdx
+26,Discord,existing_mcp,Insufficient evidence in retrieved sources,https://docs.discord.com/developers/topics/oauth2 | https://discord.com | https://raw.githubusercontent.com/discord/discord-api-docs/main/developers/topics/oauth2.mdx
+26,Discord,main_blocker,Insufficient evidence in retrieved sources,https://docs.discord.com/developers/topics/oauth2 | https://discord.com | https://raw.githubusercontent.com/discord/discord-api-docs/main/developers/topics/oauth2.mdx
+26,Discord,buildability,Insufficient evidence in retrieved sources,https://docs.discord.com/developers/topics/oauth2 | https://discord.com | https://raw.githubusercontent.com/discord/discord-api-docs/main/developers/topics/oauth2.mdx
+27,Telegram,sandbox_access,Insufficient evidence in retrieved sources,https://core.telegram.org/bots/api | https://core.telegram.org/bots/tutorial | https://core.telegram.org
+27,Telegram,production_access,Insufficient evidence in retrieved sources,https://core.telegram.org/bots/api | https://core.telegram.org/bots/tutorial | https://core.telegram.org
+27,Telegram,api_breadth,Insufficient evidence in retrieved sources,https://core.telegram.org/bots/api | https://core.telegram.org/bots/tutorial | https://core.telegram.org
+27,Telegram,existing_mcp,Insufficient evidence in retrieved sources,https://core.telegram.org/bots/api | https://core.telegram.org/bots/tutorial | https://core.telegram.org
+27,Telegram,main_blocker,Insufficient evidence in retrieved sources,https://core.telegram.org/bots/api | https://core.telegram.org/bots/tutorial | https://core.telegram.org
+27,Telegram,buildability,Insufficient evidence in retrieved sources,https://core.telegram.org/bots/api | https://core.telegram.org/bots/tutorial | https://core.telegram.org
+28,WhatsApp Business,one_liner,Insufficient evidence in retrieved sources,https://developers.facebook.com/documentation/business-messaging/whatsapp/overview
+28,WhatsApp Business,credential_path,Insufficient evidence in retrieved sources,https://developers.facebook.com/documentation/business-messaging/whatsapp/overview
+28,WhatsApp Business,auth_methods,Insufficient evidence in retrieved sources,https://developers.facebook.com/documentation/business-messaging/whatsapp/overview
+28,WhatsApp Business,sandbox_access,Insufficient evidence in retrieved sources,https://developers.facebook.com/documentation/business-messaging/whatsapp/overview
+28,WhatsApp Business,production_access,Insufficient evidence in retrieved sources,https://developers.facebook.com/documentation/business-messaging/whatsapp/overview
+28,WhatsApp Business,api_type,Insufficient evidence in retrieved sources,https://developers.facebook.com/documentation/business-messaging/whatsapp/overview
+28,WhatsApp Business,api_breadth,Insufficient evidence in retrieved sources,https://developers.facebook.com/documentation/business-messaging/whatsapp/overview
+28,WhatsApp Business,existing_mcp,Insufficient evidence in retrieved sources,https://developers.facebook.com/documentation/business-messaging/whatsapp/overview
+28,WhatsApp Business,main_blocker,Insufficient evidence in retrieved sources,https://developers.facebook.com/documentation/business-messaging/whatsapp/overview
+28,WhatsApp Business,buildability,Insufficient evidence in retrieved sources,https://developers.facebook.com/documentation/business-messaging/whatsapp/overview
+29,Aircall,one_liner,Insufficient evidence in retrieved sources,https://developers.aircall.io/api-references | https://aircall.io
+29,Aircall,credential_path,Insufficient evidence in retrieved sources,https://developers.aircall.io/api-references | https://aircall.io
+29,Aircall,sandbox_access,Insufficient evidence in retrieved sources,https://developers.aircall.io/api-references | https://aircall.io
+29,Aircall,production_access,Insufficient evidence in retrieved sources,https://developers.aircall.io/api-references | https://aircall.io
+29,Aircall,api_breadth,Insufficient evidence in retrieved sources,https://developers.aircall.io/api-references | https://aircall.io
+29,Aircall,existing_mcp,Insufficient evidence in retrieved sources,https://developers.aircall.io/api-references | https://aircall.io
+29,Aircall,main_blocker,Insufficient evidence in retrieved sources,https://developers.aircall.io/api-references | https://aircall.io
+29,Aircall,buildability,Insufficient evidence in retrieved sources,https://developers.aircall.io/api-references | https://aircall.io
+30,Vonage,one_liner,Insufficient evidence in retrieved sources,https://developer.vonage.com/en/getting-started/concepts/authentication | https://developer.vonage.com/en/home
+30,Vonage,credential_path,Insufficient evidence in retrieved sources,https://developer.vonage.com/en/getting-started/concepts/authentication | https://developer.vonage.com/en/home
+30,Vonage,sandbox_access,Insufficient evidence in retrieved sources,https://developer.vonage.com/en/getting-started/concepts/authentication | https://developer.vonage.com/en/home
+30,Vonage,production_access,Insufficient evidence in retrieved sources,https://developer.vonage.com/en/getting-started/concepts/authentication | https://developer.vonage.com/en/home
+30,Vonage,api_type,Insufficient evidence in retrieved sources,https://developer.vonage.com/en/getting-started/concepts/authentication | https://developer.vonage.com/en/home
+30,Vonage,api_breadth,Insufficient evidence in retrieved sources,https://developer.vonage.com/en/getting-started/concepts/authentication | https://developer.vonage.com/en/home
+30,Vonage,existing_mcp,Insufficient evidence in retrieved sources,https://developer.vonage.com/en/getting-started/concepts/authentication | https://developer.vonage.com/en/home
+30,Vonage,main_blocker,Insufficient evidence in retrieved sources,https://developer.vonage.com/en/getting-started/concepts/authentication | https://developer.vonage.com/en/home
+30,Vonage,buildability,Insufficient evidence in retrieved sources,https://developer.vonage.com/en/getting-started/concepts/authentication | https://developer.vonage.com/en/home
+31,Google Ads,one_liner,Insufficient evidence in retrieved sources,https://developers.google.com/google-ads/api/docs/api-policy/developer-token | https://developers.google.com/google-ads | https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server
+31,Google Ads,credential_path,Insufficient evidence in retrieved sources,https://developers.google.com/google-ads/api/docs/api-policy/developer-token | https://developers.google.com/google-ads | https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server
+31,Google Ads,sandbox_access,Insufficient evidence in retrieved sources,https://developers.google.com/google-ads/api/docs/api-policy/developer-token | https://developers.google.com/google-ads | https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server
+31,Google Ads,production_access,Insufficient evidence in retrieved sources,https://developers.google.com/google-ads/api/docs/api-policy/developer-token | https://developers.google.com/google-ads | https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server
+31,Google Ads,api_type,Insufficient evidence in retrieved sources,https://developers.google.com/google-ads/api/docs/api-policy/developer-token | https://developers.google.com/google-ads | https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server
+31,Google Ads,api_breadth,Insufficient evidence in retrieved sources,https://developers.google.com/google-ads/api/docs/api-policy/developer-token | https://developers.google.com/google-ads | https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server
+31,Google Ads,existing_mcp,Insufficient evidence in retrieved sources,https://developers.google.com/google-ads/api/docs/api-policy/developer-token | https://developers.google.com/google-ads | https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server
+31,Google Ads,main_blocker,Insufficient evidence in retrieved sources,https://developers.google.com/google-ads/api/docs/api-policy/developer-token | https://developers.google.com/google-ads | https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server
+31,Google Ads,buildability,Insufficient evidence in retrieved sources,https://developers.google.com/google-ads/api/docs/api-policy/developer-token | https://developers.google.com/google-ads | https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server
+32,Meta Ads,one_liner,Insufficient evidence in retrieved sources,https://developers.facebook.com/documentation/ads-commerce/marketing-api
+32,Meta Ads,credential_path,Insufficient evidence in retrieved sources,https://developers.facebook.com/documentation/ads-commerce/marketing-api
+32,Meta Ads,auth_methods,Insufficient evidence in retrieved sources,https://developers.facebook.com/documentation/ads-commerce/marketing-api
+32,Meta Ads,sandbox_access,Insufficient evidence in retrieved sources,https://developers.facebook.com/documentation/ads-commerce/marketing-api
+32,Meta Ads,production_access,Insufficient evidence in retrieved sources,https://developers.facebook.com/documentation/ads-commerce/marketing-api
+32,Meta Ads,api_type,Insufficient evidence in retrieved sources,https://developers.facebook.com/documentation/ads-commerce/marketing-api
+32,Meta Ads,api_breadth,Insufficient evidence in retrieved sources,https://developers.facebook.com/documentation/ads-commerce/marketing-api
+32,Meta Ads,existing_mcp,Insufficient evidence in retrieved sources,https://developers.facebook.com/documentation/ads-commerce/marketing-api
+32,Meta Ads,main_blocker,Insufficient evidence in retrieved sources,https://developers.facebook.com/documentation/ads-commerce/marketing-api
+32,Meta Ads,buildability,Insufficient evidence in retrieved sources,https://developers.facebook.com/documentation/ads-commerce/marketing-api
+33,LinkedIn Ads,one_liner,Insufficient evidence in retrieved sources,https://learn.microsoft.com/en-us/linkedin/marketing/increasing-access?view=li-lms-2026-11 | https://learn.microsoft.com/en-us/linkedin/marketing/?view=li-lms-2026-11
+33,LinkedIn Ads,credential_path,Insufficient evidence in retrieved sources,https://learn.microsoft.com/en-us/linkedin/marketing/increasing-access?view=li-lms-2026-11 | https://learn.microsoft.com/en-us/linkedin/marketing/?view=li-lms-2026-11
+33,LinkedIn Ads,sandbox_access,Insufficient evidence in retrieved sources,https://learn.microsoft.com/en-us/linkedin/marketing/increasing-access?view=li-lms-2026-11 | https://learn.microsoft.com/en-us/linkedin/marketing/?view=li-lms-2026-11
+33,LinkedIn Ads,api_type,Insufficient evidence in retrieved sources,https://learn.microsoft.com/en-us/linkedin/marketing/increasing-access?view=li-lms-2026-11 | https://learn.microsoft.com/en-us/linkedin/marketing/?view=li-lms-2026-11
+33,LinkedIn Ads,api_breadth,Insufficient evidence in retrieved sources,https://learn.microsoft.com/en-us/linkedin/marketing/increasing-access?view=li-lms-2026-11 | https://learn.microsoft.com/en-us/linkedin/marketing/?view=li-lms-2026-11
+33,LinkedIn Ads,existing_mcp,Insufficient evidence in retrieved sources,https://learn.microsoft.com/en-us/linkedin/marketing/increasing-access?view=li-lms-2026-11 | https://learn.microsoft.com/en-us/linkedin/marketing/?view=li-lms-2026-11
+34,GoHighLevel,one_liner,Insufficient evidence in retrieved sources,https://marketplace.gohighlevel.com/docs/Authorization/OAuth2.0/ | https://highlevel.stoplight.io
+34,GoHighLevel,credential_path,Insufficient evidence in retrieved sources,https://marketplace.gohighlevel.com/docs/Authorization/OAuth2.0/ | https://highlevel.stoplight.io
+34,GoHighLevel,sandbox_access,Insufficient evidence in retrieved sources,https://marketplace.gohighlevel.com/docs/Authorization/OAuth2.0/ | https://highlevel.stoplight.io
+34,GoHighLevel,production_access,Insufficient evidence in retrieved sources,https://marketplace.gohighlevel.com/docs/Authorization/OAuth2.0/ | https://highlevel.stoplight.io
+34,GoHighLevel,api_type,Insufficient evidence in retrieved sources,https://marketplace.gohighlevel.com/docs/Authorization/OAuth2.0/ | https://highlevel.stoplight.io
+34,GoHighLevel,api_breadth,Insufficient evidence in retrieved sources,https://marketplace.gohighlevel.com/docs/Authorization/OAuth2.0/ | https://highlevel.stoplight.io
+34,GoHighLevel,existing_mcp,Insufficient evidence in retrieved sources,https://marketplace.gohighlevel.com/docs/Authorization/OAuth2.0/ | https://highlevel.stoplight.io
+34,GoHighLevel,main_blocker,Insufficient evidence in retrieved sources,https://marketplace.gohighlevel.com/docs/Authorization/OAuth2.0/ | https://highlevel.stoplight.io
+34,GoHighLevel,buildability,Insufficient evidence in retrieved sources,https://marketplace.gohighlevel.com/docs/Authorization/OAuth2.0/ | https://highlevel.stoplight.io
+35,Mailchimp,one_liner,Insufficient evidence in retrieved sources,https://mailchimp.com/developer/marketing/api-concepts/api-structure | https://mailchimp.com/developer
+35,Mailchimp,credential_path,Insufficient evidence in retrieved sources,https://mailchimp.com/developer/marketing/api-concepts/api-structure | https://mailchimp.com/developer
+35,Mailchimp,auth_methods,Insufficient evidence in retrieved sources,https://mailchimp.com/developer/marketing/api-concepts/api-structure | https://mailchimp.com/developer
+35,Mailchimp,sandbox_access,Insufficient evidence in retrieved sources,https://mailchimp.com/developer/marketing/api-concepts/api-structure | https://mailchimp.com/developer
+35,Mailchimp,production_access,Insufficient evidence in retrieved sources,https://mailchimp.com/developer/marketing/api-concepts/api-structure | https://mailchimp.com/developer
+35,Mailchimp,api_type,Insufficient evidence in retrieved sources,https://mailchimp.com/developer/marketing/api-concepts/api-structure | https://mailchimp.com/developer
+35,Mailchimp,api_breadth,Insufficient evidence in retrieved sources,https://mailchimp.com/developer/marketing/api-concepts/api-structure | https://mailchimp.com/developer
+35,Mailchimp,existing_mcp,Insufficient evidence in retrieved sources,https://mailchimp.com/developer/marketing/api-concepts/api-structure | https://mailchimp.com/developer
+35,Mailchimp,main_blocker,Insufficient evidence in retrieved sources,https://mailchimp.com/developer/marketing/api-concepts/api-structure | https://mailchimp.com/developer
+35,Mailchimp,buildability,Insufficient evidence in retrieved sources,https://mailchimp.com/developer/marketing/api-concepts/api-structure | https://mailchimp.com/developer
+36,Klaviyo,credential_path,Insufficient evidence in retrieved sources,https://developers.klaviyo.com/en/docs/authenticate_ | https://developers.klaviyo.com/en
+36,Klaviyo,sandbox_access,Insufficient evidence in retrieved sources,https://developers.klaviyo.com/en/docs/authenticate_ | https://developers.klaviyo.com/en
+36,Klaviyo,api_type,Insufficient evidence in retrieved sources,https://developers.klaviyo.com/en/docs/authenticate_ | https://developers.klaviyo.com/en
+36,Klaviyo,api_breadth,Insufficient evidence in retrieved sources,https://developers.klaviyo.com/en/docs/authenticate_ | https://developers.klaviyo.com/en
+36,Klaviyo,existing_mcp,Insufficient evidence in retrieved sources,https://developers.klaviyo.com/en/docs/authenticate_ | https://developers.klaviyo.com/en
+37,systeme.io,one_liner,Insufficient evidence in retrieved sources,https://developer.systeme.io/reference/api | https://systeme.io
+37,systeme.io,credential_path,Insufficient evidence in retrieved sources,https://developer.systeme.io/reference/api | https://systeme.io
+37,systeme.io,sandbox_access,Insufficient evidence in retrieved sources,https://developer.systeme.io/reference/api | https://systeme.io
+37,systeme.io,production_access,Insufficient evidence in retrieved sources,https://developer.systeme.io/reference/api | https://systeme.io
+37,systeme.io,api_type,Insufficient evidence in retrieved sources,https://developer.systeme.io/reference/api | https://systeme.io
+37,systeme.io,api_breadth,Insufficient evidence in retrieved sources,https://developer.systeme.io/reference/api | https://systeme.io
+37,systeme.io,existing_mcp,Insufficient evidence in retrieved sources,https://developer.systeme.io/reference/api | https://systeme.io
+37,systeme.io,main_blocker,Insufficient evidence in retrieved sources,https://developer.systeme.io/reference/api | https://systeme.io
+37,systeme.io,buildability,Insufficient evidence in retrieved sources,https://developer.systeme.io/reference/api | https://systeme.io
+38,Pinterest,one_liner,Insufficient evidence in retrieved sources,https://developers.pinterest.com/docs/getting-started/connect-app/ | https://developers.pinterest.com
+38,Pinterest,credential_path,Insufficient evidence in retrieved sources,https://developers.pinterest.com/docs/getting-started/connect-app/ | https://developers.pinterest.com
+38,Pinterest,sandbox_access,Insufficient evidence in retrieved sources,https://developers.pinterest.com/docs/getting-started/connect-app/ | https://developers.pinterest.com
+38,Pinterest,production_access,Insufficient evidence in retrieved sources,https://developers.pinterest.com/docs/getting-started/connect-app/ | https://developers.pinterest.com
+38,Pinterest,api_type,Insufficient evidence in retrieved sources,https://developers.pinterest.com/docs/getting-started/connect-app/ | https://developers.pinterest.com
+38,Pinterest,api_breadth,Insufficient evidence in retrieved sources,https://developers.pinterest.com/docs/getting-started/connect-app/ | https://developers.pinterest.com
+38,Pinterest,existing_mcp,Insufficient evidence in retrieved sources,https://developers.pinterest.com/docs/getting-started/connect-app/ | https://developers.pinterest.com
+38,Pinterest,main_blocker,Insufficient evidence in retrieved sources,https://developers.pinterest.com/docs/getting-started/connect-app/ | https://developers.pinterest.com
+38,Pinterest,buildability,Insufficient evidence in retrieved sources,https://developers.pinterest.com/docs/getting-started/connect-app/ | https://developers.pinterest.com
+39,Threads (Meta),one_liner,Insufficient evidence in retrieved sources,https://developers.facebook.com/documentation/threads
+39,Threads (Meta),credential_path,Insufficient evidence in retrieved sources,https://developers.facebook.com/documentation/threads
+39,Threads (Meta),auth_methods,Insufficient evidence in retrieved sources,https://developers.facebook.com/documentation/threads
+39,Threads (Meta),sandbox_access,Insufficient evidence in retrieved sources,https://developers.facebook.com/documentation/threads
+39,Threads (Meta),production_access,Insufficient evidence in retrieved sources,https://developers.facebook.com/documentation/threads
+39,Threads (Meta),api_type,Insufficient evidence in retrieved sources,https://developers.facebook.com/documentation/threads
+39,Threads (Meta),api_breadth,Insufficient evidence in retrieved sources,https://developers.facebook.com/documentation/threads
+39,Threads (Meta),existing_mcp,Insufficient evidence in retrieved sources,https://developers.facebook.com/documentation/threads
+39,Threads (Meta),main_blocker,Insufficient evidence in retrieved sources,https://developers.facebook.com/documentation/threads
+39,Threads (Meta),buildability,Insufficient evidence in retrieved sources,https://developers.facebook.com/documentation/threads
+40,SendGrid,one_liner,Insufficient evidence in retrieved sources,https://www.twilio.com:443/docs/sendgrid/api-reference/how-to-use-the-sendgrid-v3-api/authentication | https://www.twilio.com/en-us/sendgrid
+40,SendGrid,credential_path,Insufficient evidence in retrieved sources,https://www.twilio.com:443/docs/sendgrid/api-reference/how-to-use-the-sendgrid-v3-api/authentication | https://www.twilio.com/en-us/sendgrid
+40,SendGrid,sandbox_access,Insufficient evidence in retrieved sources,https://www.twilio.com:443/docs/sendgrid/api-reference/how-to-use-the-sendgrid-v3-api/authentication | https://www.twilio.com/en-us/sendgrid
+40,SendGrid,production_access,Insufficient evidence in retrieved sources,https://www.twilio.com:443/docs/sendgrid/api-reference/how-to-use-the-sendgrid-v3-api/authentication | https://www.twilio.com/en-us/sendgrid
+40,SendGrid,existing_mcp,Insufficient evidence in retrieved sources,https://www.twilio.com:443/docs/sendgrid/api-reference/how-to-use-the-sendgrid-v3-api/authentication | https://www.twilio.com/en-us/sendgrid
+40,SendGrid,main_blocker,Insufficient evidence in retrieved sources,https://www.twilio.com:443/docs/sendgrid/api-reference/how-to-use-the-sendgrid-v3-api/authentication | https://www.twilio.com/en-us/sendgrid
+40,SendGrid,buildability,Insufficient evidence in retrieved sources,https://www.twilio.com:443/docs/sendgrid/api-reference/how-to-use-the-sendgrid-v3-api/authentication | https://www.twilio.com/en-us/sendgrid
+41,Shopify,one_liner,Insufficient evidence in retrieved sources,https://shopify.dev/docs/apps/build/authentication-authorization | https://shopify.dev/docs | https://shopify.dev/docs/api/usage/authentication
+41,Shopify,credential_path,Insufficient evidence in retrieved sources,https://shopify.dev/docs/apps/build/authentication-authorization | https://shopify.dev/docs | https://shopify.dev/docs/api/usage/authentication
+41,Shopify,sandbox_access,Insufficient evidence in retrieved sources,https://shopify.dev/docs/apps/build/authentication-authorization | https://shopify.dev/docs | https://shopify.dev/docs/api/usage/authentication
+41,Shopify,production_access,Insufficient evidence in retrieved sources,https://shopify.dev/docs/apps/build/authentication-authorization | https://shopify.dev/docs | https://shopify.dev/docs/api/usage/authentication
+41,Shopify,api_type,Insufficient evidence in retrieved sources,https://shopify.dev/docs/apps/build/authentication-authorization | https://shopify.dev/docs | https://shopify.dev/docs/api/usage/authentication
+41,Shopify,api_breadth,Insufficient evidence in retrieved sources,https://shopify.dev/docs/apps/build/authentication-authorization | https://shopify.dev/docs | https://shopify.dev/docs/api/usage/authentication
+41,Shopify,existing_mcp,Insufficient evidence in retrieved sources,https://shopify.dev/docs/apps/build/authentication-authorization | https://shopify.dev/docs | https://shopify.dev/docs/api/usage/authentication
+41,Shopify,main_blocker,Insufficient evidence in retrieved sources,https://shopify.dev/docs/apps/build/authentication-authorization | https://shopify.dev/docs | https://shopify.dev/docs/api/usage/authentication
+41,Shopify,buildability,Insufficient evidence in retrieved sources,https://shopify.dev/docs/apps/build/authentication-authorization | https://shopify.dev/docs | https://shopify.dev/docs/api/usage/authentication
+42,WooCommerce,one_liner,Insufficient evidence in retrieved sources,https://woocommerce.com/document/woocommerce-rest-api/ | https://woocommerce.com/document/woocommerce-rest-api/ | https://woocommerce.github.io/woocommerce-rest-api-docs/
+42,WooCommerce,credential_path,Insufficient evidence in retrieved sources,https://woocommerce.com/document/woocommerce-rest-api/ | https://woocommerce.com/document/woocommerce-rest-api/ | https://woocommerce.github.io/woocommerce-rest-api-docs/
+42,WooCommerce,sandbox_access,Insufficient evidence in retrieved sources,https://woocommerce.com/document/woocommerce-rest-api/ | https://woocommerce.com/document/woocommerce-rest-api/ | https://woocommerce.github.io/woocommerce-rest-api-docs/
+42,WooCommerce,production_access,Insufficient evidence in retrieved sources,https://woocommerce.com/document/woocommerce-rest-api/ | https://woocommerce.com/document/woocommerce-rest-api/ | https://woocommerce.github.io/woocommerce-rest-api-docs/
+42,WooCommerce,api_breadth,Insufficient evidence in retrieved sources,https://woocommerce.com/document/woocommerce-rest-api/ | https://woocommerce.com/document/woocommerce-rest-api/ | https://woocommerce.github.io/woocommerce-rest-api-docs/
+42,WooCommerce,existing_mcp,Insufficient evidence in retrieved sources,https://woocommerce.com/document/woocommerce-rest-api/ | https://woocommerce.com/document/woocommerce-rest-api/ | https://woocommerce.github.io/woocommerce-rest-api-docs/
+42,WooCommerce,main_blocker,Insufficient evidence in retrieved sources,https://woocommerce.com/document/woocommerce-rest-api/ | https://woocommerce.com/document/woocommerce-rest-api/ | https://woocommerce.github.io/woocommerce-rest-api-docs/
+42,WooCommerce,buildability,Insufficient evidence in retrieved sources,https://woocommerce.com/document/woocommerce-rest-api/ | https://woocommerce.com/document/woocommerce-rest-api/ | https://woocommerce.github.io/woocommerce-rest-api-docs/
+43,BigCommerce,one_liner,Insufficient evidence in retrieved sources,https://docs.bigcommerce.com/developer/docs/overview/api-fundamentals/api-accounts | https://docs.bigcommerce.com/developer/docs/overview/quick-start | https://docs.bigcommerce.com/developer/docs/b2b-edition/getting-started/authentication | https://docs.bigcommerce.com/developer/docs/storefront/guides/graphql-storefront-api/authentication
+43,BigCommerce,credential_path,Insufficient evidence in retrieved sources,https://docs.bigcommerce.com/developer/docs/overview/api-fundamentals/api-accounts | https://docs.bigcommerce.com/developer/docs/overview/quick-start | https://docs.bigcommerce.com/developer/docs/b2b-edition/getting-started/authentication | https://docs.bigcommerce.com/developer/docs/storefront/guides/graphql-storefront-api/authentication
+43,BigCommerce,sandbox_access,Insufficient evidence in retrieved sources,https://docs.bigcommerce.com/developer/docs/overview/api-fundamentals/api-accounts | https://docs.bigcommerce.com/developer/docs/overview/quick-start | https://docs.bigcommerce.com/developer/docs/b2b-edition/getting-started/authentication | https://docs.bigcommerce.com/developer/docs/storefront/guides/graphql-storefront-api/authentication
+43,BigCommerce,production_access,Insufficient evidence in retrieved sources,https://docs.bigcommerce.com/developer/docs/overview/api-fundamentals/api-accounts | https://docs.bigcommerce.com/developer/docs/overview/quick-start | https://docs.bigcommerce.com/developer/docs/b2b-edition/getting-started/authentication | https://docs.bigcommerce.com/developer/docs/storefront/guides/graphql-storefront-api/authentication
+43,BigCommerce,api_breadth,Insufficient evidence in retrieved sources,https://docs.bigcommerce.com/developer/docs/overview/api-fundamentals/api-accounts | https://docs.bigcommerce.com/developer/docs/overview/quick-start | https://docs.bigcommerce.com/developer/docs/b2b-edition/getting-started/authentication | https://docs.bigcommerce.com/developer/docs/storefront/guides/graphql-storefront-api/authentication
+43,BigCommerce,existing_mcp,Insufficient evidence in retrieved sources,https://docs.bigcommerce.com/developer/docs/overview/api-fundamentals/api-accounts | https://docs.bigcommerce.com/developer/docs/overview/quick-start | https://docs.bigcommerce.com/developer/docs/b2b-edition/getting-started/authentication | https://docs.bigcommerce.com/developer/docs/storefront/guides/graphql-storefront-api/authentication
+43,BigCommerce,main_blocker,Insufficient evidence in retrieved sources,https://docs.bigcommerce.com/developer/docs/overview/api-fundamentals/api-accounts | https://docs.bigcommerce.com/developer/docs/overview/quick-start | https://docs.bigcommerce.com/developer/docs/b2b-edition/getting-started/authentication | https://docs.bigcommerce.com/developer/docs/storefront/guides/graphql-storefront-api/authentication
+43,BigCommerce,buildability,Insufficient evidence in retrieved sources,https://docs.bigcommerce.com/developer/docs/overview/api-fundamentals/api-accounts | https://docs.bigcommerce.com/developer/docs/overview/quick-start | https://docs.bigcommerce.com/developer/docs/b2b-edition/getting-started/authentication | https://docs.bigcommerce.com/developer/docs/storefront/guides/graphql-storefront-api/authentication
+44,Salesforce Commerce Cloud,one_liner,Insufficient evidence in retrieved sources,https://developer.salesforce.com/developer-centers/commerce-cloud
+44,Salesforce Commerce Cloud,credential_path,Insufficient evidence in retrieved sources,https://developer.salesforce.com/developer-centers/commerce-cloud
+44,Salesforce Commerce Cloud,auth_methods,Insufficient evidence in retrieved sources,https://developer.salesforce.com/developer-centers/commerce-cloud
+44,Salesforce Commerce Cloud,sandbox_access,Insufficient evidence in retrieved sources,https://developer.salesforce.com/developer-centers/commerce-cloud
+44,Salesforce Commerce Cloud,production_access,Insufficient evidence in retrieved sources,https://developer.salesforce.com/developer-centers/commerce-cloud
+44,Salesforce Commerce Cloud,api_type,Insufficient evidence in retrieved sources,https://developer.salesforce.com/developer-centers/commerce-cloud
+44,Salesforce Commerce Cloud,api_breadth,Insufficient evidence in retrieved sources,https://developer.salesforce.com/developer-centers/commerce-cloud
+44,Salesforce Commerce Cloud,existing_mcp,Insufficient evidence in retrieved sources,https://developer.salesforce.com/developer-centers/commerce-cloud
+44,Salesforce Commerce Cloud,main_blocker,Insufficient evidence in retrieved sources,https://developer.salesforce.com/developer-centers/commerce-cloud
+44,Salesforce Commerce Cloud,buildability,Insufficient evidence in retrieved sources,https://developer.salesforce.com/developer-centers/commerce-cloud
+45,Magento (Adobe Commerce),one_liner,Insufficient evidence in retrieved sources,https://developer.adobe.com/commerce/webapi/get-started/authentication/ | https://developer.adobe.com/commerce/ | https://developer.adobe.com/commerce/webapi/rest/authentication/
+45,Magento (Adobe Commerce),credential_path,Insufficient evidence in retrieved sources,https://developer.adobe.com/commerce/webapi/get-started/authentication/ | https://developer.adobe.com/commerce/ | https://developer.adobe.com/commerce/webapi/rest/authentication/
+45,Magento (Adobe Commerce),sandbox_access,Insufficient evidence in retrieved sources,https://developer.adobe.com/commerce/webapi/get-started/authentication/ | https://developer.adobe.com/commerce/ | https://developer.adobe.com/commerce/webapi/rest/authentication/
+45,Magento (Adobe Commerce),production_access,Insufficient evidence in retrieved sources,https://developer.adobe.com/commerce/webapi/get-started/authentication/ | https://developer.adobe.com/commerce/ | https://developer.adobe.com/commerce/webapi/rest/authentication/
+45,Magento (Adobe Commerce),api_breadth,Insufficient evidence in retrieved sources,https://developer.adobe.com/commerce/webapi/get-started/authentication/ | https://developer.adobe.com/commerce/ | https://developer.adobe.com/commerce/webapi/rest/authentication/
+45,Magento (Adobe Commerce),existing_mcp,Insufficient evidence in retrieved sources,https://developer.adobe.com/commerce/webapi/get-started/authentication/ | https://developer.adobe.com/commerce/ | https://developer.adobe.com/commerce/webapi/rest/authentication/
+45,Magento (Adobe Commerce),main_blocker,Insufficient evidence in retrieved sources,https://developer.adobe.com/commerce/webapi/get-started/authentication/ | https://developer.adobe.com/commerce/ | https://developer.adobe.com/commerce/webapi/rest/authentication/
+45,Magento (Adobe Commerce),buildability,Insufficient evidence in retrieved sources,https://developer.adobe.com/commerce/webapi/get-started/authentication/ | https://developer.adobe.com/commerce/ | https://developer.adobe.com/commerce/webapi/rest/authentication/
+46,Squarespace,one_liner,Insufficient evidence in retrieved sources,https://developers.squarespace.com/commerce-apis/authentication-and-permissions | https://developers.squarespace.com
+46,Squarespace,credential_path,Insufficient evidence in retrieved sources,https://developers.squarespace.com/commerce-apis/authentication-and-permissions | https://developers.squarespace.com
+46,Squarespace,sandbox_access,Insufficient evidence in retrieved sources,https://developers.squarespace.com/commerce-apis/authentication-and-permissions | https://developers.squarespace.com
+46,Squarespace,production_access,Insufficient evidence in retrieved sources,https://developers.squarespace.com/commerce-apis/authentication-and-permissions | https://developers.squarespace.com
+46,Squarespace,api_type,Insufficient evidence in retrieved sources,https://developers.squarespace.com/commerce-apis/authentication-and-permissions | https://developers.squarespace.com
+46,Squarespace,api_breadth,Insufficient evidence in retrieved sources,https://developers.squarespace.com/commerce-apis/authentication-and-permissions | https://developers.squarespace.com
+46,Squarespace,existing_mcp,Insufficient evidence in retrieved sources,https://developers.squarespace.com/commerce-apis/authentication-and-permissions | https://developers.squarespace.com
+46,Squarespace,main_blocker,Insufficient evidence in retrieved sources,https://developers.squarespace.com/commerce-apis/authentication-and-permissions | https://developers.squarespace.com
+46,Squarespace,buildability,Insufficient evidence in retrieved sources,https://developers.squarespace.com/commerce-apis/authentication-and-permissions | https://developers.squarespace.com
+47,Ecwid,one_liner,Insufficient evidence in retrieved sources,https://docs.ecwid.com/api-reference | https://docs.ecwid.com/
+47,Ecwid,credential_path,Insufficient evidence in retrieved sources,https://docs.ecwid.com/api-reference | https://docs.ecwid.com/
+47,Ecwid,sandbox_access,Insufficient evidence in retrieved sources,https://docs.ecwid.com/api-reference | https://docs.ecwid.com/
+47,Ecwid,production_access,Insufficient evidence in retrieved sources,https://docs.ecwid.com/api-reference | https://docs.ecwid.com/
+47,Ecwid,api_breadth,Insufficient evidence in retrieved sources,https://docs.ecwid.com/api-reference | https://docs.ecwid.com/
+47,Ecwid,existing_mcp,Insufficient evidence in retrieved sources,https://docs.ecwid.com/api-reference | https://docs.ecwid.com/
+47,Ecwid,main_blocker,Insufficient evidence in retrieved sources,https://docs.ecwid.com/api-reference | https://docs.ecwid.com/
+47,Ecwid,buildability,Insufficient evidence in retrieved sources,https://docs.ecwid.com/api-reference | https://docs.ecwid.com/
+48,Gumroad,one_liner,Insufficient evidence in retrieved sources,https://gumroad.com/api
+48,Gumroad,credential_path,Insufficient evidence in retrieved sources,https://gumroad.com/api
+48,Gumroad,auth_methods,Insufficient evidence in retrieved sources,https://gumroad.com/api
+48,Gumroad,sandbox_access,Insufficient evidence in retrieved sources,https://gumroad.com/api
+48,Gumroad,production_access,Insufficient evidence in retrieved sources,https://gumroad.com/api
+48,Gumroad,api_type,Insufficient evidence in retrieved sources,https://gumroad.com/api
+48,Gumroad,api_breadth,Insufficient evidence in retrieved sources,https://gumroad.com/api
+48,Gumroad,existing_mcp,Insufficient evidence in retrieved sources,https://gumroad.com/api
+48,Gumroad,main_blocker,Insufficient evidence in retrieved sources,https://gumroad.com/api
+48,Gumroad,buildability,Insufficient evidence in retrieved sources,https://gumroad.com/api
+49,Amazon Selling Partner,one_liner,Insufficient evidence in retrieved sources,https://developer-docs.amazon/sp-api/docs/sp-api-registration-overview | https://developer-docs.amazon/sp-api
+49,Amazon Selling Partner,credential_path,Insufficient evidence in retrieved sources,https://developer-docs.amazon/sp-api/docs/sp-api-registration-overview | https://developer-docs.amazon/sp-api
+49,Amazon Selling Partner,auth_methods,Insufficient evidence in retrieved sources,https://developer-docs.amazon/sp-api/docs/sp-api-registration-overview | https://developer-docs.amazon/sp-api
+49,Amazon Selling Partner,sandbox_access,Insufficient evidence in retrieved sources,https://developer-docs.amazon/sp-api/docs/sp-api-registration-overview | https://developer-docs.amazon/sp-api
+49,Amazon Selling Partner,production_access,Insufficient evidence in retrieved sources,https://developer-docs.amazon/sp-api/docs/sp-api-registration-overview | https://developer-docs.amazon/sp-api
+49,Amazon Selling Partner,api_type,Insufficient evidence in retrieved sources,https://developer-docs.amazon/sp-api/docs/sp-api-registration-overview | https://developer-docs.amazon/sp-api
+49,Amazon Selling Partner,api_breadth,Insufficient evidence in retrieved sources,https://developer-docs.amazon/sp-api/docs/sp-api-registration-overview | https://developer-docs.amazon/sp-api
+49,Amazon Selling Partner,existing_mcp,Insufficient evidence in retrieved sources,https://developer-docs.amazon/sp-api/docs/sp-api-registration-overview | https://developer-docs.amazon/sp-api
+49,Amazon Selling Partner,main_blocker,Insufficient evidence in retrieved sources,https://developer-docs.amazon/sp-api/docs/sp-api-registration-overview | https://developer-docs.amazon/sp-api
+49,Amazon Selling Partner,buildability,Insufficient evidence in retrieved sources,https://developer-docs.amazon/sp-api/docs/sp-api-registration-overview | https://developer-docs.amazon/sp-api
+50,fanbasis,one_liner,Insufficient evidence in retrieved sources,https://demo.embedded.fanbasis.io/docs/api-reference
+50,fanbasis,credential_path,Insufficient evidence in retrieved sources,https://demo.embedded.fanbasis.io/docs/api-reference
+50,fanbasis,auth_methods,Insufficient evidence in retrieved sources,https://demo.embedded.fanbasis.io/docs/api-reference
+50,fanbasis,sandbox_access,Insufficient evidence in retrieved sources,https://demo.embedded.fanbasis.io/docs/api-reference
+50,fanbasis,production_access,Insufficient evidence in retrieved sources,https://demo.embedded.fanbasis.io/docs/api-reference
+50,fanbasis,api_type,Insufficient evidence in retrieved sources,https://demo.embedded.fanbasis.io/docs/api-reference
+50,fanbasis,api_breadth,Insufficient evidence in retrieved sources,https://demo.embedded.fanbasis.io/docs/api-reference
+50,fanbasis,existing_mcp,Insufficient evidence in retrieved sources,https://demo.embedded.fanbasis.io/docs/api-reference
+50,fanbasis,main_blocker,Insufficient evidence in retrieved sources,https://demo.embedded.fanbasis.io/docs/api-reference
+50,fanbasis,buildability,Insufficient evidence in retrieved sources,https://demo.embedded.fanbasis.io/docs/api-reference
+51,DataForSEO,one_liner,Insufficient evidence in retrieved sources,https://docs.dataforseo.com/v3/auth/ | https://docs.dataforseo.com/v3/
+51,DataForSEO,credential_path,Insufficient evidence in retrieved sources,https://docs.dataforseo.com/v3/auth/ | https://docs.dataforseo.com/v3/
+51,DataForSEO,sandbox_access,Insufficient evidence in retrieved sources,https://docs.dataforseo.com/v3/auth/ | https://docs.dataforseo.com/v3/
+51,DataForSEO,api_breadth,Insufficient evidence in retrieved sources,https://docs.dataforseo.com/v3/auth/ | https://docs.dataforseo.com/v3/
+51,DataForSEO,existing_mcp,Insufficient evidence in retrieved sources,https://docs.dataforseo.com/v3/auth/ | https://docs.dataforseo.com/v3/
+51,DataForSEO,main_blocker,Insufficient evidence in retrieved sources,https://docs.dataforseo.com/v3/auth/ | https://docs.dataforseo.com/v3/
+52,SE Ranking,one_liner,Insufficient evidence in retrieved sources,https://seranking.com/api/project/getting-started/ | https://help.seranking.com/hc/en-us/articles/21824256441756-How-to-connect-SE-Ranking-s-Data-API-to-Make
+52,SE Ranking,sandbox_access,Insufficient evidence in retrieved sources,https://seranking.com/api/project/getting-started/ | https://help.seranking.com/hc/en-us/articles/21824256441756-How-to-connect-SE-Ranking-s-Data-API-to-Make
+52,SE Ranking,api_type,Insufficient evidence in retrieved sources,https://seranking.com/api/project/getting-started/ | https://help.seranking.com/hc/en-us/articles/21824256441756-How-to-connect-SE-Ranking-s-Data-API-to-Make
+52,SE Ranking,api_breadth,Insufficient evidence in retrieved sources,https://seranking.com/api/project/getting-started/ | https://help.seranking.com/hc/en-us/articles/21824256441756-How-to-connect-SE-Ranking-s-Data-API-to-Make
+52,SE Ranking,existing_mcp,Insufficient evidence in retrieved sources,https://seranking.com/api/project/getting-started/ | https://help.seranking.com/hc/en-us/articles/21824256441756-How-to-connect-SE-Ranking-s-Data-API-to-Make
+52,SE Ranking,main_blocker,Insufficient evidence in retrieved sources,https://seranking.com/api/project/getting-started/ | https://help.seranking.com/hc/en-us/articles/21824256441756-How-to-connect-SE-Ranking-s-Data-API-to-Make
+52,SE Ranking,buildability,Insufficient evidence in retrieved sources,https://seranking.com/api/project/getting-started/ | https://help.seranking.com/hc/en-us/articles/21824256441756-How-to-connect-SE-Ranking-s-Data-API-to-Make
+53,Ahrefs,one_liner,Insufficient evidence in retrieved sources,https://docs.ahrefs.com/en/api/docs/introduction | https://docs.ahrefs.com/
+53,Ahrefs,credential_path,Insufficient evidence in retrieved sources,https://docs.ahrefs.com/en/api/docs/introduction | https://docs.ahrefs.com/
+53,Ahrefs,sandbox_access,Insufficient evidence in retrieved sources,https://docs.ahrefs.com/en/api/docs/introduction | https://docs.ahrefs.com/
+53,Ahrefs,api_type,Insufficient evidence in retrieved sources,https://docs.ahrefs.com/en/api/docs/introduction | https://docs.ahrefs.com/
+53,Ahrefs,api_breadth,Insufficient evidence in retrieved sources,https://docs.ahrefs.com/en/api/docs/introduction | https://docs.ahrefs.com/
+53,Ahrefs,existing_mcp,Insufficient evidence in retrieved sources,https://docs.ahrefs.com/en/api/docs/introduction | https://docs.ahrefs.com/
+54,MrScraper,one_liner,Insufficient evidence in retrieved sources,https://docs.mrscraper.com/docs/getting-started/overview | https://docs.mrscraper.com/docs/getting-started/mcp-server | https://docs.mrscraper.com/docs/residential-proxy/configuration/authentication
+54,MrScraper,credential_path,Insufficient evidence in retrieved sources,https://docs.mrscraper.com/docs/getting-started/overview | https://docs.mrscraper.com/docs/getting-started/mcp-server | https://docs.mrscraper.com/docs/residential-proxy/configuration/authentication
+54,MrScraper,sandbox_access,Insufficient evidence in retrieved sources,https://docs.mrscraper.com/docs/getting-started/overview | https://docs.mrscraper.com/docs/getting-started/mcp-server | https://docs.mrscraper.com/docs/residential-proxy/configuration/authentication
+54,MrScraper,production_access,Insufficient evidence in retrieved sources,https://docs.mrscraper.com/docs/getting-started/overview | https://docs.mrscraper.com/docs/getting-started/mcp-server | https://docs.mrscraper.com/docs/residential-proxy/configuration/authentication
+54,MrScraper,api_type,Insufficient evidence in retrieved sources,https://docs.mrscraper.com/docs/getting-started/overview | https://docs.mrscraper.com/docs/getting-started/mcp-server | https://docs.mrscraper.com/docs/residential-proxy/configuration/authentication
+54,MrScraper,api_breadth,Insufficient evidence in retrieved sources,https://docs.mrscraper.com/docs/getting-started/overview | https://docs.mrscraper.com/docs/getting-started/mcp-server | https://docs.mrscraper.com/docs/residential-proxy/configuration/authentication
+54,MrScraper,main_blocker,Insufficient evidence in retrieved sources,https://docs.mrscraper.com/docs/getting-started/overview | https://docs.mrscraper.com/docs/getting-started/mcp-server | https://docs.mrscraper.com/docs/residential-proxy/configuration/authentication
+54,MrScraper,buildability,Insufficient evidence in retrieved sources,https://docs.mrscraper.com/docs/getting-started/overview | https://docs.mrscraper.com/docs/getting-started/mcp-server | https://docs.mrscraper.com/docs/residential-proxy/configuration/authentication
+55,Apify,one_liner,Insufficient evidence in retrieved sources,https://docs.apify.com/api/v2 | https://docs.apify.com | https://docs.apify.com/mcp | https://apify.com/pricing
+55,Apify,credential_path,Insufficient evidence in retrieved sources,https://docs.apify.com/api/v2 | https://docs.apify.com | https://docs.apify.com/mcp | https://apify.com/pricing
+55,Apify,sandbox_access,Insufficient evidence in retrieved sources,https://docs.apify.com/api/v2 | https://docs.apify.com | https://docs.apify.com/mcp | https://apify.com/pricing
+55,Apify,production_access,Insufficient evidence in retrieved sources,https://docs.apify.com/api/v2 | https://docs.apify.com | https://docs.apify.com/mcp | https://apify.com/pricing
+55,Apify,api_type,Insufficient evidence in retrieved sources,https://docs.apify.com/api/v2 | https://docs.apify.com | https://docs.apify.com/mcp | https://apify.com/pricing
+55,Apify,api_breadth,Insufficient evidence in retrieved sources,https://docs.apify.com/api/v2 | https://docs.apify.com | https://docs.apify.com/mcp | https://apify.com/pricing
+55,Apify,main_blocker,Insufficient evidence in retrieved sources,https://docs.apify.com/api/v2 | https://docs.apify.com | https://docs.apify.com/mcp | https://apify.com/pricing
+55,Apify,buildability,Insufficient evidence in retrieved sources,https://docs.apify.com/api/v2 | https://docs.apify.com | https://docs.apify.com/mcp | https://apify.com/pricing
+56,Firecrawl,credential_path,Insufficient evidence in retrieved sources,https://docs.firecrawl.dev/introduction | https://raw.githubusercontent.com/mendableai/firecrawl-mcp-server/main/README.md | https://www.firecrawl.dev/ | https://docs.firecrawl.dev/mcp-server
+56,Firecrawl,sandbox_access,Insufficient evidence in retrieved sources,https://docs.firecrawl.dev/introduction | https://raw.githubusercontent.com/mendableai/firecrawl-mcp-server/main/README.md | https://www.firecrawl.dev/ | https://docs.firecrawl.dev/mcp-server
+56,Firecrawl,api_breadth,Insufficient evidence in retrieved sources,https://docs.firecrawl.dev/introduction | https://raw.githubusercontent.com/mendableai/firecrawl-mcp-server/main/README.md | https://www.firecrawl.dev/ | https://docs.firecrawl.dev/mcp-server
+56,Firecrawl,main_blocker,Insufficient evidence in retrieved sources,https://docs.firecrawl.dev/introduction | https://raw.githubusercontent.com/mendableai/firecrawl-mcp-server/main/README.md | https://www.firecrawl.dev/ | https://docs.firecrawl.dev/mcp-server
+57,Bright Data,one_liner,Insufficient evidence in retrieved sources,https://docs.brightdata.com/api-reference/authentication | https://brightdata.com
+57,Bright Data,credential_path,Insufficient evidence in retrieved sources,https://docs.brightdata.com/api-reference/authentication | https://brightdata.com
+57,Bright Data,sandbox_access,Insufficient evidence in retrieved sources,https://docs.brightdata.com/api-reference/authentication | https://brightdata.com
+57,Bright Data,production_access,Insufficient evidence in retrieved sources,https://docs.brightdata.com/api-reference/authentication | https://brightdata.com
+57,Bright Data,api_type,Insufficient evidence in retrieved sources,https://docs.brightdata.com/api-reference/authentication | https://brightdata.com
+57,Bright Data,api_breadth,Insufficient evidence in retrieved sources,https://docs.brightdata.com/api-reference/authentication | https://brightdata.com
+57,Bright Data,existing_mcp,Insufficient evidence in retrieved sources,https://docs.brightdata.com/api-reference/authentication | https://brightdata.com
+57,Bright Data,main_blocker,Insufficient evidence in retrieved sources,https://docs.brightdata.com/api-reference/authentication | https://brightdata.com
+57,Bright Data,buildability,Insufficient evidence in retrieved sources,https://docs.brightdata.com/api-reference/authentication | https://brightdata.com
+58,Sherlock,one_liner,Insufficient evidence in retrieved sources,https://github.com/sherlock-project/sherlock
+58,Sherlock,credential_path,Insufficient evidence in retrieved sources,https://github.com/sherlock-project/sherlock
+58,Sherlock,auth_methods,Insufficient evidence in retrieved sources,https://github.com/sherlock-project/sherlock
+58,Sherlock,sandbox_access,Insufficient evidence in retrieved sources,https://github.com/sherlock-project/sherlock
+58,Sherlock,production_access,Insufficient evidence in retrieved sources,https://github.com/sherlock-project/sherlock
+58,Sherlock,api_breadth,Insufficient evidence in retrieved sources,https://github.com/sherlock-project/sherlock
+58,Sherlock,existing_mcp,Insufficient evidence in retrieved sources,https://github.com/sherlock-project/sherlock
+59,Waterfall.io,one_liner,Insufficient evidence in retrieved sources,https://www.waterfall.io/
+59,Waterfall.io,credential_path,Insufficient evidence in retrieved sources,https://www.waterfall.io/
+59,Waterfall.io,sandbox_access,Insufficient evidence in retrieved sources,https://www.waterfall.io/
+59,Waterfall.io,production_access,Insufficient evidence in retrieved sources,https://www.waterfall.io/
+59,Waterfall.io,api_type,Insufficient evidence in retrieved sources,https://www.waterfall.io/
+59,Waterfall.io,api_breadth,Insufficient evidence in retrieved sources,https://www.waterfall.io/
+59,Waterfall.io,existing_mcp,Insufficient evidence in retrieved sources,https://www.waterfall.io/
+59,Waterfall.io,main_blocker,Insufficient evidence in retrieved sources,https://www.waterfall.io/
+59,Waterfall.io,buildability,Insufficient evidence in retrieved sources,https://www.waterfall.io/
+60,Clay,one_liner,Insufficient evidence in retrieved sources,https://www.clay.com/
+60,Clay,credential_path,Insufficient evidence in retrieved sources,https://www.clay.com/
+60,Clay,auth_methods,Insufficient evidence in retrieved sources,https://www.clay.com/
+60,Clay,sandbox_access,Insufficient evidence in retrieved sources,https://www.clay.com/
+60,Clay,production_access,Insufficient evidence in retrieved sources,https://www.clay.com/
+60,Clay,api_type,Insufficient evidence in retrieved sources,https://www.clay.com/
+60,Clay,api_breadth,Insufficient evidence in retrieved sources,https://www.clay.com/
+60,Clay,existing_mcp,Insufficient evidence in retrieved sources,https://www.clay.com/
+60,Clay,main_blocker,Insufficient evidence in retrieved sources,https://www.clay.com/
+60,Clay,buildability,Insufficient evidence in retrieved sources,https://www.clay.com/
+61,GitHub,one_liner,Insufficient evidence in retrieved sources,https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api | https://raw.githubusercontent.com/github/github-mcp-server/main/README.md | https://docs.github.com/en/rest | https://docs.github.com/en/get-started/learning-about-github/githubs-plans
+61,GitHub,credential_path,Insufficient evidence in retrieved sources,https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api | https://raw.githubusercontent.com/github/github-mcp-server/main/README.md | https://docs.github.com/en/rest | https://docs.github.com/en/get-started/learning-about-github/githubs-plans
+61,GitHub,sandbox_access,Insufficient evidence in retrieved sources,https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api | https://raw.githubusercontent.com/github/github-mcp-server/main/README.md | https://docs.github.com/en/rest | https://docs.github.com/en/get-started/learning-about-github/githubs-plans
+61,GitHub,production_access,Insufficient evidence in retrieved sources,https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api | https://raw.githubusercontent.com/github/github-mcp-server/main/README.md | https://docs.github.com/en/rest | https://docs.github.com/en/get-started/learning-about-github/githubs-plans
+61,GitHub,main_blocker,Insufficient evidence in retrieved sources,https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api | https://raw.githubusercontent.com/github/github-mcp-server/main/README.md | https://docs.github.com/en/rest | https://docs.github.com/en/get-started/learning-about-github/githubs-plans
+61,GitHub,buildability,Insufficient evidence in retrieved sources,https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api | https://raw.githubusercontent.com/github/github-mcp-server/main/README.md | https://docs.github.com/en/rest | https://docs.github.com/en/get-started/learning-about-github/githubs-plans
+62,Vercel,one_liner,Insufficient evidence in retrieved sources,https://vercel.com/docs/rest-api | https://vercel.com/docs/rest-api
+62,Vercel,credential_path,Insufficient evidence in retrieved sources,https://vercel.com/docs/rest-api | https://vercel.com/docs/rest-api
+62,Vercel,sandbox_access,Insufficient evidence in retrieved sources,https://vercel.com/docs/rest-api | https://vercel.com/docs/rest-api
+62,Vercel,production_access,Insufficient evidence in retrieved sources,https://vercel.com/docs/rest-api | https://vercel.com/docs/rest-api
+62,Vercel,existing_mcp,Insufficient evidence in retrieved sources,https://vercel.com/docs/rest-api | https://vercel.com/docs/rest-api
+62,Vercel,main_blocker,Insufficient evidence in retrieved sources,https://vercel.com/docs/rest-api | https://vercel.com/docs/rest-api
+62,Vercel,buildability,Insufficient evidence in retrieved sources,https://vercel.com/docs/rest-api | https://vercel.com/docs/rest-api
+63,Netlify,one_liner,Insufficient evidence in retrieved sources,https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/ | https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/
+63,Netlify,credential_path,Insufficient evidence in retrieved sources,https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/ | https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/
+63,Netlify,sandbox_access,Insufficient evidence in retrieved sources,https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/ | https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/
+63,Netlify,production_access,Insufficient evidence in retrieved sources,https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/ | https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/
+63,Netlify,existing_mcp,Insufficient evidence in retrieved sources,https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/ | https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/
+63,Netlify,main_blocker,Insufficient evidence in retrieved sources,https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/ | https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/
+63,Netlify,buildability,Insufficient evidence in retrieved sources,https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/ | https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/
+64,Cloudflare,one_liner,Insufficient evidence in retrieved sources,https://developers.cloudflare.com/fundamentals/api/get-started/ | https://developers.cloudflare.com/api/ | https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/
+64,Cloudflare,credential_path,Insufficient evidence in retrieved sources,https://developers.cloudflare.com/fundamentals/api/get-started/ | https://developers.cloudflare.com/api/ | https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/
+64,Cloudflare,sandbox_access,Insufficient evidence in retrieved sources,https://developers.cloudflare.com/fundamentals/api/get-started/ | https://developers.cloudflare.com/api/ | https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/
+64,Cloudflare,production_access,Insufficient evidence in retrieved sources,https://developers.cloudflare.com/fundamentals/api/get-started/ | https://developers.cloudflare.com/api/ | https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/
+64,Cloudflare,api_type,Insufficient evidence in retrieved sources,https://developers.cloudflare.com/fundamentals/api/get-started/ | https://developers.cloudflare.com/api/ | https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/
+64,Cloudflare,api_breadth,Insufficient evidence in retrieved sources,https://developers.cloudflare.com/fundamentals/api/get-started/ | https://developers.cloudflare.com/api/ | https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/
+64,Cloudflare,main_blocker,Insufficient evidence in retrieved sources,https://developers.cloudflare.com/fundamentals/api/get-started/ | https://developers.cloudflare.com/api/ | https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/
+64,Cloudflare,buildability,Insufficient evidence in retrieved sources,https://developers.cloudflare.com/fundamentals/api/get-started/ | https://developers.cloudflare.com/api/ | https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/
+65,Supabase,credential_path,Insufficient evidence in retrieved sources,https://supabase.com/docs/guides/api | https://supabase.com/docs | https://supabase.com/docs/guides/ai-tools/mcp
+65,Supabase,sandbox_access,Insufficient evidence in retrieved sources,https://supabase.com/docs/guides/api | https://supabase.com/docs | https://supabase.com/docs/guides/ai-tools/mcp
+65,Supabase,production_access,Insufficient evidence in retrieved sources,https://supabase.com/docs/guides/api | https://supabase.com/docs | https://supabase.com/docs/guides/ai-tools/mcp
+65,Supabase,api_breadth,Insufficient evidence in retrieved sources,https://supabase.com/docs/guides/api | https://supabase.com/docs | https://supabase.com/docs/guides/ai-tools/mcp
+65,Supabase,main_blocker,Insufficient evidence in retrieved sources,https://supabase.com/docs/guides/api | https://supabase.com/docs | https://supabase.com/docs/guides/ai-tools/mcp
+65,Supabase,buildability,Insufficient evidence in retrieved sources,https://supabase.com/docs/guides/api | https://supabase.com/docs | https://supabase.com/docs/guides/ai-tools/mcp
+66,Neo4j,one_liner,Insufficient evidence in retrieved sources,
+66,Neo4j,credential_path,Insufficient evidence in retrieved sources,
+66,Neo4j,auth_methods,Insufficient evidence in retrieved sources,
+66,Neo4j,sandbox_access,Insufficient evidence in retrieved sources,
+66,Neo4j,production_access,Insufficient evidence in retrieved sources,
+66,Neo4j,api_type,Insufficient evidence in retrieved sources,
+66,Neo4j,api_breadth,Insufficient evidence in retrieved sources,
+66,Neo4j,existing_mcp,Insufficient evidence in retrieved sources,
+66,Neo4j,main_blocker,Insufficient evidence in retrieved sources,
+66,Neo4j,buildability,Insufficient evidence in retrieved sources,
+67,Snowflake,one_liner,Insufficient evidence in retrieved sources,https://docs.snowflake.com/en/developer-guide/sql-api/authenticating | https://docs.snowflake.com/en/
+67,Snowflake,credential_path,Insufficient evidence in retrieved sources,https://docs.snowflake.com/en/developer-guide/sql-api/authenticating | https://docs.snowflake.com/en/
+67,Snowflake,sandbox_access,Insufficient evidence in retrieved sources,https://docs.snowflake.com/en/developer-guide/sql-api/authenticating | https://docs.snowflake.com/en/
+67,Snowflake,production_access,Insufficient evidence in retrieved sources,https://docs.snowflake.com/en/developer-guide/sql-api/authenticating | https://docs.snowflake.com/en/
+67,Snowflake,api_type,Insufficient evidence in retrieved sources,https://docs.snowflake.com/en/developer-guide/sql-api/authenticating | https://docs.snowflake.com/en/
+67,Snowflake,api_breadth,Insufficient evidence in retrieved sources,https://docs.snowflake.com/en/developer-guide/sql-api/authenticating | https://docs.snowflake.com/en/
+67,Snowflake,existing_mcp,Insufficient evidence in retrieved sources,https://docs.snowflake.com/en/developer-guide/sql-api/authenticating | https://docs.snowflake.com/en/
+67,Snowflake,main_blocker,Insufficient evidence in retrieved sources,https://docs.snowflake.com/en/developer-guide/sql-api/authenticating | https://docs.snowflake.com/en/
+67,Snowflake,buildability,Insufficient evidence in retrieved sources,https://docs.snowflake.com/en/developer-guide/sql-api/authenticating | https://docs.snowflake.com/en/
+68,MongoDB Atlas,one_liner,Insufficient evidence in retrieved sources,https://www.mongodb.com/docs/atlas/configure-api-access/ | https://www.mongodb.com/docs/atlas/api/
+68,MongoDB Atlas,sandbox_access,Insufficient evidence in retrieved sources,https://www.mongodb.com/docs/atlas/configure-api-access/ | https://www.mongodb.com/docs/atlas/api/
+68,MongoDB Atlas,api_breadth,Insufficient evidence in retrieved sources,https://www.mongodb.com/docs/atlas/configure-api-access/ | https://www.mongodb.com/docs/atlas/api/
+68,MongoDB Atlas,existing_mcp,Insufficient evidence in retrieved sources,https://www.mongodb.com/docs/atlas/configure-api-access/ | https://www.mongodb.com/docs/atlas/api/
+69,Datadog,one_liner,Insufficient evidence in retrieved sources,https://docs.datadoghq.com/api/latest/authentication/ | https://docs.datadoghq.com/api
+69,Datadog,credential_path,Insufficient evidence in retrieved sources,https://docs.datadoghq.com/api/latest/authentication/ | https://docs.datadoghq.com/api
+69,Datadog,sandbox_access,Insufficient evidence in retrieved sources,https://docs.datadoghq.com/api/latest/authentication/ | https://docs.datadoghq.com/api
+69,Datadog,production_access,Insufficient evidence in retrieved sources,https://docs.datadoghq.com/api/latest/authentication/ | https://docs.datadoghq.com/api
+69,Datadog,api_breadth,Insufficient evidence in retrieved sources,https://docs.datadoghq.com/api/latest/authentication/ | https://docs.datadoghq.com/api
+69,Datadog,existing_mcp,Insufficient evidence in retrieved sources,https://docs.datadoghq.com/api/latest/authentication/ | https://docs.datadoghq.com/api
+69,Datadog,main_blocker,Insufficient evidence in retrieved sources,https://docs.datadoghq.com/api/latest/authentication/ | https://docs.datadoghq.com/api
+69,Datadog,buildability,Insufficient evidence in retrieved sources,https://docs.datadoghq.com/api/latest/authentication/ | https://docs.datadoghq.com/api
+70,Sentry,one_liner,Insufficient evidence in retrieved sources,https://docs.sentry.io/api/auth/ | https://docs.sentry.io/api/
+70,Sentry,credential_path,Insufficient evidence in retrieved sources,https://docs.sentry.io/api/auth/ | https://docs.sentry.io/api/
+70,Sentry,sandbox_access,Insufficient evidence in retrieved sources,https://docs.sentry.io/api/auth/ | https://docs.sentry.io/api/
+70,Sentry,production_access,Insufficient evidence in retrieved sources,https://docs.sentry.io/api/auth/ | https://docs.sentry.io/api/
+70,Sentry,api_type,Insufficient evidence in retrieved sources,https://docs.sentry.io/api/auth/ | https://docs.sentry.io/api/
+70,Sentry,api_breadth,Insufficient evidence in retrieved sources,https://docs.sentry.io/api/auth/ | https://docs.sentry.io/api/
+70,Sentry,existing_mcp,Insufficient evidence in retrieved sources,https://docs.sentry.io/api/auth/ | https://docs.sentry.io/api/
+70,Sentry,main_blocker,Insufficient evidence in retrieved sources,https://docs.sentry.io/api/auth/ | https://docs.sentry.io/api/
+70,Sentry,buildability,Insufficient evidence in retrieved sources,https://docs.sentry.io/api/auth/ | https://docs.sentry.io/api/
+71,Notion,one_liner,Insufficient evidence in retrieved sources,https://developers.notion.com/guides/authorization/overview | https://developers.notion.com/guides/notion-api/quick-start | https://developers.notion.com/guides/mcp/overview
+71,Notion,credential_path,Insufficient evidence in retrieved sources,https://developers.notion.com/guides/authorization/overview | https://developers.notion.com/guides/notion-api/quick-start | https://developers.notion.com/guides/mcp/overview
+71,Notion,sandbox_access,Insufficient evidence in retrieved sources,https://developers.notion.com/guides/authorization/overview | https://developers.notion.com/guides/notion-api/quick-start | https://developers.notion.com/guides/mcp/overview
+71,Notion,production_access,Insufficient evidence in retrieved sources,https://developers.notion.com/guides/authorization/overview | https://developers.notion.com/guides/notion-api/quick-start | https://developers.notion.com/guides/mcp/overview
+71,Notion,existing_mcp,Insufficient evidence in retrieved sources,https://developers.notion.com/guides/authorization/overview | https://developers.notion.com/guides/notion-api/quick-start | https://developers.notion.com/guides/mcp/overview
+71,Notion,main_blocker,Insufficient evidence in retrieved sources,https://developers.notion.com/guides/authorization/overview | https://developers.notion.com/guides/notion-api/quick-start | https://developers.notion.com/guides/mcp/overview
+71,Notion,buildability,Insufficient evidence in retrieved sources,https://developers.notion.com/guides/authorization/overview | https://developers.notion.com/guides/notion-api/quick-start | https://developers.notion.com/guides/mcp/overview
+72,Airtable,credential_path,Insufficient evidence in retrieved sources,https://support.airtable.com/articles/9934989703-creating-personal-access-tokens | https://airtable.com/developers/agents
+72,Airtable,sandbox_access,Insufficient evidence in retrieved sources,https://support.airtable.com/articles/9934989703-creating-personal-access-tokens | https://airtable.com/developers/agents
+72,Airtable,production_access,Insufficient evidence in retrieved sources,https://support.airtable.com/articles/9934989703-creating-personal-access-tokens | https://airtable.com/developers/agents
+72,Airtable,api_type,Insufficient evidence in retrieved sources,https://support.airtable.com/articles/9934989703-creating-personal-access-tokens | https://airtable.com/developers/agents
+72,Airtable,api_breadth,Insufficient evidence in retrieved sources,https://support.airtable.com/articles/9934989703-creating-personal-access-tokens | https://airtable.com/developers/agents
+72,Airtable,existing_mcp,Insufficient evidence in retrieved sources,https://support.airtable.com/articles/9934989703-creating-personal-access-tokens | https://airtable.com/developers/agents
+72,Airtable,main_blocker,Insufficient evidence in retrieved sources,https://support.airtable.com/articles/9934989703-creating-personal-access-tokens | https://airtable.com/developers/agents
+72,Airtable,buildability,Insufficient evidence in retrieved sources,https://support.airtable.com/articles/9934989703-creating-personal-access-tokens | https://airtable.com/developers/agents
+73,Linear,one_liner,Insufficient evidence in retrieved sources,https://linear.app/developers/graphql | https://linear.app/developers | https://linear.app/docs/mcp
+73,Linear,credential_path,Insufficient evidence in retrieved sources,https://linear.app/developers/graphql | https://linear.app/developers | https://linear.app/docs/mcp
+73,Linear,sandbox_access,Insufficient evidence in retrieved sources,https://linear.app/developers/graphql | https://linear.app/developers | https://linear.app/docs/mcp
+73,Linear,production_access,Insufficient evidence in retrieved sources,https://linear.app/developers/graphql | https://linear.app/developers | https://linear.app/docs/mcp
+73,Linear,api_breadth,Insufficient evidence in retrieved sources,https://linear.app/developers/graphql | https://linear.app/developers | https://linear.app/docs/mcp
+73,Linear,main_blocker,Insufficient evidence in retrieved sources,https://linear.app/developers/graphql | https://linear.app/developers | https://linear.app/docs/mcp
+73,Linear,buildability,Insufficient evidence in retrieved sources,https://linear.app/developers/graphql | https://linear.app/developers | https://linear.app/docs/mcp
+74,Jira,one_liner,Insufficient evidence in retrieved sources,https://developer.atlassian.com/cloud/jira/platform/basic-auth-for-rest-apis/ | https://developer.atlassian.com
+74,Jira,credential_path,Insufficient evidence in retrieved sources,https://developer.atlassian.com/cloud/jira/platform/basic-auth-for-rest-apis/ | https://developer.atlassian.com
+74,Jira,sandbox_access,Insufficient evidence in retrieved sources,https://developer.atlassian.com/cloud/jira/platform/basic-auth-for-rest-apis/ | https://developer.atlassian.com
+74,Jira,production_access,Insufficient evidence in retrieved sources,https://developer.atlassian.com/cloud/jira/platform/basic-auth-for-rest-apis/ | https://developer.atlassian.com
+74,Jira,existing_mcp,Insufficient evidence in retrieved sources,https://developer.atlassian.com/cloud/jira/platform/basic-auth-for-rest-apis/ | https://developer.atlassian.com
+74,Jira,main_blocker,Insufficient evidence in retrieved sources,https://developer.atlassian.com/cloud/jira/platform/basic-auth-for-rest-apis/ | https://developer.atlassian.com
+74,Jira,buildability,Insufficient evidence in retrieved sources,https://developer.atlassian.com/cloud/jira/platform/basic-auth-for-rest-apis/ | https://developer.atlassian.com
+75,Asana,one_liner,Insufficient evidence in retrieved sources,https://developers.asana.com/docs/authentication | https://developers.asana.com | https://developers.asana.com/docs/using-asanas-mcp-server
+75,Asana,credential_path,Insufficient evidence in retrieved sources,https://developers.asana.com/docs/authentication | https://developers.asana.com | https://developers.asana.com/docs/using-asanas-mcp-server
+75,Asana,sandbox_access,Insufficient evidence in retrieved sources,https://developers.asana.com/docs/authentication | https://developers.asana.com | https://developers.asana.com/docs/using-asanas-mcp-server
+75,Asana,production_access,Insufficient evidence in retrieved sources,https://developers.asana.com/docs/authentication | https://developers.asana.com | https://developers.asana.com/docs/using-asanas-mcp-server
+75,Asana,api_type,Insufficient evidence in retrieved sources,https://developers.asana.com/docs/authentication | https://developers.asana.com | https://developers.asana.com/docs/using-asanas-mcp-server
+75,Asana,main_blocker,Insufficient evidence in retrieved sources,https://developers.asana.com/docs/authentication | https://developers.asana.com | https://developers.asana.com/docs/using-asanas-mcp-server
+75,Asana,buildability,Insufficient evidence in retrieved sources,https://developers.asana.com/docs/authentication | https://developers.asana.com | https://developers.asana.com/docs/using-asanas-mcp-server
+76,Monday.com,one_liner,Insufficient evidence in retrieved sources,https://developer.monday.com/api-reference/docs/authentication | https://developer.monday.com | https://developer.monday.com/api-reference/
+76,Monday.com,credential_path,Insufficient evidence in retrieved sources,https://developer.monday.com/api-reference/docs/authentication | https://developer.monday.com | https://developer.monday.com/api-reference/
+76,Monday.com,auth_methods,Insufficient evidence in retrieved sources,https://developer.monday.com/api-reference/docs/authentication | https://developer.monday.com | https://developer.monday.com/api-reference/
+76,Monday.com,production_access,Insufficient evidence in retrieved sources,https://developer.monday.com/api-reference/docs/authentication | https://developer.monday.com | https://developer.monday.com/api-reference/
+76,Monday.com,api_breadth,Insufficient evidence in retrieved sources,https://developer.monday.com/api-reference/docs/authentication | https://developer.monday.com | https://developer.monday.com/api-reference/
+76,Monday.com,existing_mcp,Insufficient evidence in retrieved sources,https://developer.monday.com/api-reference/docs/authentication | https://developer.monday.com | https://developer.monday.com/api-reference/
+76,Monday.com,main_blocker,Insufficient evidence in retrieved sources,https://developer.monday.com/api-reference/docs/authentication | https://developer.monday.com | https://developer.monday.com/api-reference/
+76,Monday.com,buildability,Insufficient evidence in retrieved sources,https://developer.monday.com/api-reference/docs/authentication | https://developer.monday.com | https://developer.monday.com/api-reference/
+77,ClickUp,one_liner,Insufficient evidence in retrieved sources,https://developer.clickup.com/docs/authentication | https://developer.clickup.com/
+77,ClickUp,credential_path,Insufficient evidence in retrieved sources,https://developer.clickup.com/docs/authentication | https://developer.clickup.com/
+77,ClickUp,sandbox_access,Insufficient evidence in retrieved sources,https://developer.clickup.com/docs/authentication | https://developer.clickup.com/
+77,ClickUp,production_access,Insufficient evidence in retrieved sources,https://developer.clickup.com/docs/authentication | https://developer.clickup.com/
+77,ClickUp,api_type,Insufficient evidence in retrieved sources,https://developer.clickup.com/docs/authentication | https://developer.clickup.com/
+77,ClickUp,main_blocker,Insufficient evidence in retrieved sources,https://developer.clickup.com/docs/authentication | https://developer.clickup.com/
+77,ClickUp,buildability,Insufficient evidence in retrieved sources,https://developer.clickup.com/docs/authentication | https://developer.clickup.com/
+78,Coda,one_liner,Insufficient evidence in retrieved sources,https://docs.superhuman.com/developers/apis/v1 | https://docs.superhuman.com/developers/apis/v1
+78,Coda,credential_path,Insufficient evidence in retrieved sources,https://docs.superhuman.com/developers/apis/v1 | https://docs.superhuman.com/developers/apis/v1
+78,Coda,auth_methods,Insufficient evidence in retrieved sources,https://docs.superhuman.com/developers/apis/v1 | https://docs.superhuman.com/developers/apis/v1
+78,Coda,sandbox_access,Insufficient evidence in retrieved sources,https://docs.superhuman.com/developers/apis/v1 | https://docs.superhuman.com/developers/apis/v1
+78,Coda,production_access,Insufficient evidence in retrieved sources,https://docs.superhuman.com/developers/apis/v1 | https://docs.superhuman.com/developers/apis/v1
+78,Coda,api_breadth,Insufficient evidence in retrieved sources,https://docs.superhuman.com/developers/apis/v1 | https://docs.superhuman.com/developers/apis/v1
+78,Coda,existing_mcp,Insufficient evidence in retrieved sources,https://docs.superhuman.com/developers/apis/v1 | https://docs.superhuman.com/developers/apis/v1
+78,Coda,main_blocker,Insufficient evidence in retrieved sources,https://docs.superhuman.com/developers/apis/v1 | https://docs.superhuman.com/developers/apis/v1
+78,Coda,buildability,Insufficient evidence in retrieved sources,https://docs.superhuman.com/developers/apis/v1 | https://docs.superhuman.com/developers/apis/v1
+79,Smartsheet,one_liner,Insufficient evidence in retrieved sources,https://developers.smartsheet.com/api/smartsheet/guides/basics/authentication | https://help.smartsheet.com/articles/2482389-generate-API-key
+79,Smartsheet,credential_path,Insufficient evidence in retrieved sources,https://developers.smartsheet.com/api/smartsheet/guides/basics/authentication | https://help.smartsheet.com/articles/2482389-generate-API-key
+79,Smartsheet,sandbox_access,Insufficient evidence in retrieved sources,https://developers.smartsheet.com/api/smartsheet/guides/basics/authentication | https://help.smartsheet.com/articles/2482389-generate-API-key
+79,Smartsheet,production_access,Insufficient evidence in retrieved sources,https://developers.smartsheet.com/api/smartsheet/guides/basics/authentication | https://help.smartsheet.com/articles/2482389-generate-API-key
+79,Smartsheet,api_type,Insufficient evidence in retrieved sources,https://developers.smartsheet.com/api/smartsheet/guides/basics/authentication | https://help.smartsheet.com/articles/2482389-generate-API-key
+79,Smartsheet,api_breadth,Insufficient evidence in retrieved sources,https://developers.smartsheet.com/api/smartsheet/guides/basics/authentication | https://help.smartsheet.com/articles/2482389-generate-API-key
+79,Smartsheet,existing_mcp,Insufficient evidence in retrieved sources,https://developers.smartsheet.com/api/smartsheet/guides/basics/authentication | https://help.smartsheet.com/articles/2482389-generate-API-key
+79,Smartsheet,main_blocker,Insufficient evidence in retrieved sources,https://developers.smartsheet.com/api/smartsheet/guides/basics/authentication | https://help.smartsheet.com/articles/2482389-generate-API-key
+79,Smartsheet,buildability,Insufficient evidence in retrieved sources,https://developers.smartsheet.com/api/smartsheet/guides/basics/authentication | https://help.smartsheet.com/articles/2482389-generate-API-key
+80,Harvest,credential_path,Insufficient evidence in retrieved sources,https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/ | https://www.getharvest.com/
+80,Harvest,sandbox_access,Insufficient evidence in retrieved sources,https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/ | https://www.getharvest.com/
+80,Harvest,production_access,Insufficient evidence in retrieved sources,https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/ | https://www.getharvest.com/
+80,Harvest,api_type,Insufficient evidence in retrieved sources,https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/ | https://www.getharvest.com/
+80,Harvest,api_breadth,Insufficient evidence in retrieved sources,https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/ | https://www.getharvest.com/
+80,Harvest,existing_mcp,Insufficient evidence in retrieved sources,https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/ | https://www.getharvest.com/
+80,Harvest,main_blocker,Insufficient evidence in retrieved sources,https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/ | https://www.getharvest.com/
+80,Harvest,buildability,Insufficient evidence in retrieved sources,https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/ | https://www.getharvest.com/
+81,Stripe,credential_path,Insufficient evidence in retrieved sources,https://docs.stripe.com/keys.md | https://docs.stripe.com/api/authentication.md | https://docs.stripe.com/api | https://docs.stripe.com/mcp.md | https://docs.stripe.com/api/authentication | https://docs.stripe.com/api/three-d-secure/authentication
+81,Stripe,production_access,Insufficient evidence in retrieved sources,https://docs.stripe.com/keys.md | https://docs.stripe.com/api/authentication.md | https://docs.stripe.com/api | https://docs.stripe.com/mcp.md | https://docs.stripe.com/api/authentication | https://docs.stripe.com/api/three-d-secure/authentication
+81,Stripe,api_type,Insufficient evidence in retrieved sources,https://docs.stripe.com/keys.md | https://docs.stripe.com/api/authentication.md | https://docs.stripe.com/api | https://docs.stripe.com/mcp.md | https://docs.stripe.com/api/authentication | https://docs.stripe.com/api/three-d-secure/authentication
+81,Stripe,main_blocker,Insufficient evidence in retrieved sources,https://docs.stripe.com/keys.md | https://docs.stripe.com/api/authentication.md | https://docs.stripe.com/api | https://docs.stripe.com/mcp.md | https://docs.stripe.com/api/authentication | https://docs.stripe.com/api/three-d-secure/authentication
+81,Stripe,buildability,Insufficient evidence in retrieved sources,https://docs.stripe.com/keys.md | https://docs.stripe.com/api/authentication.md | https://docs.stripe.com/api | https://docs.stripe.com/mcp.md | https://docs.stripe.com/api/authentication | https://docs.stripe.com/api/three-d-secure/authentication
+82,Plaid,one_liner,Insufficient evidence in retrieved sources,https://plaid.com/docs/sandbox/ | https://plaid.com/docs/quickstart/ | https://plaid.com/docs/
+82,Plaid,credential_path,Insufficient evidence in retrieved sources,https://plaid.com/docs/sandbox/ | https://plaid.com/docs/quickstart/ | https://plaid.com/docs/
+82,Plaid,api_type,Insufficient evidence in retrieved sources,https://plaid.com/docs/sandbox/ | https://plaid.com/docs/quickstart/ | https://plaid.com/docs/
+82,Plaid,existing_mcp,Insufficient evidence in retrieved sources,https://plaid.com/docs/sandbox/ | https://plaid.com/docs/quickstart/ | https://plaid.com/docs/
+83,Binance,one_liner,Insufficient evidence in retrieved sources,https://raw.githubusercontent.com/binance/binance-spot-api-docs/master/rest-api.md
+83,Binance,credential_path,Insufficient evidence in retrieved sources,https://raw.githubusercontent.com/binance/binance-spot-api-docs/master/rest-api.md
+83,Binance,sandbox_access,Insufficient evidence in retrieved sources,https://raw.githubusercontent.com/binance/binance-spot-api-docs/master/rest-api.md
+83,Binance,production_access,Insufficient evidence in retrieved sources,https://raw.githubusercontent.com/binance/binance-spot-api-docs/master/rest-api.md
+83,Binance,api_breadth,Insufficient evidence in retrieved sources,https://raw.githubusercontent.com/binance/binance-spot-api-docs/master/rest-api.md
+83,Binance,existing_mcp,Insufficient evidence in retrieved sources,https://raw.githubusercontent.com/binance/binance-spot-api-docs/master/rest-api.md
+83,Binance,main_blocker,Insufficient evidence in retrieved sources,https://raw.githubusercontent.com/binance/binance-spot-api-docs/master/rest-api.md
+83,Binance,buildability,Insufficient evidence in retrieved sources,https://raw.githubusercontent.com/binance/binance-spot-api-docs/master/rest-api.md
+84,Paygent Connect,one_liner,Insufficient evidence in retrieved sources,
+84,Paygent Connect,credential_path,Insufficient evidence in retrieved sources,
+84,Paygent Connect,auth_methods,Insufficient evidence in retrieved sources,
+84,Paygent Connect,sandbox_access,Insufficient evidence in retrieved sources,
+84,Paygent Connect,production_access,Insufficient evidence in retrieved sources,
+84,Paygent Connect,api_type,Insufficient evidence in retrieved sources,
+84,Paygent Connect,api_breadth,Insufficient evidence in retrieved sources,
+84,Paygent Connect,existing_mcp,Insufficient evidence in retrieved sources,
+84,Paygent Connect,main_blocker,Insufficient evidence in retrieved sources,
+84,Paygent Connect,buildability,Insufficient evidence in retrieved sources,
+85,iPayX,one_liner,Insufficient evidence in retrieved sources,https://www.ipayx.ai/docs
+85,iPayX,credential_path,Insufficient evidence in retrieved sources,https://www.ipayx.ai/docs
+85,iPayX,auth_methods,Insufficient evidence in retrieved sources,https://www.ipayx.ai/docs
+85,iPayX,sandbox_access,Insufficient evidence in retrieved sources,https://www.ipayx.ai/docs
+85,iPayX,production_access,Insufficient evidence in retrieved sources,https://www.ipayx.ai/docs
+85,iPayX,api_type,Insufficient evidence in retrieved sources,https://www.ipayx.ai/docs
+85,iPayX,api_breadth,Insufficient evidence in retrieved sources,https://www.ipayx.ai/docs
+85,iPayX,existing_mcp,Insufficient evidence in retrieved sources,https://www.ipayx.ai/docs
+85,iPayX,main_blocker,Insufficient evidence in retrieved sources,https://www.ipayx.ai/docs
+85,iPayX,buildability,Insufficient evidence in retrieved sources,https://www.ipayx.ai/docs
+86,QuickBooks,one_liner,Insufficient evidence in retrieved sources,https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization | https://developer.intuit.com/app/developer/homepage
+86,QuickBooks,credential_path,Insufficient evidence in retrieved sources,https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization | https://developer.intuit.com/app/developer/homepage
+86,QuickBooks,auth_methods,Insufficient evidence in retrieved sources,https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization | https://developer.intuit.com/app/developer/homepage
+86,QuickBooks,sandbox_access,Insufficient evidence in retrieved sources,https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization | https://developer.intuit.com/app/developer/homepage
+86,QuickBooks,production_access,Insufficient evidence in retrieved sources,https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization | https://developer.intuit.com/app/developer/homepage
+86,QuickBooks,api_type,Insufficient evidence in retrieved sources,https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization | https://developer.intuit.com/app/developer/homepage
+86,QuickBooks,api_breadth,Insufficient evidence in retrieved sources,https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization | https://developer.intuit.com/app/developer/homepage
+86,QuickBooks,existing_mcp,Insufficient evidence in retrieved sources,https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization | https://developer.intuit.com/app/developer/homepage
+86,QuickBooks,main_blocker,Insufficient evidence in retrieved sources,https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization | https://developer.intuit.com/app/developer/homepage
+86,QuickBooks,buildability,Insufficient evidence in retrieved sources,https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization | https://developer.intuit.com/app/developer/homepage
+87,Xero,one_liner,Insufficient evidence in retrieved sources,https://developer.xero.com/documentation/guides/oauth2/overview/ | https://developer.xero.com
+87,Xero,credential_path,Insufficient evidence in retrieved sources,https://developer.xero.com/documentation/guides/oauth2/overview/ | https://developer.xero.com
+87,Xero,sandbox_access,Insufficient evidence in retrieved sources,https://developer.xero.com/documentation/guides/oauth2/overview/ | https://developer.xero.com
+87,Xero,production_access,Insufficient evidence in retrieved sources,https://developer.xero.com/documentation/guides/oauth2/overview/ | https://developer.xero.com
+87,Xero,api_type,Insufficient evidence in retrieved sources,https://developer.xero.com/documentation/guides/oauth2/overview/ | https://developer.xero.com
+87,Xero,existing_mcp,Insufficient evidence in retrieved sources,https://developer.xero.com/documentation/guides/oauth2/overview/ | https://developer.xero.com
+87,Xero,main_blocker,Insufficient evidence in retrieved sources,https://developer.xero.com/documentation/guides/oauth2/overview/ | https://developer.xero.com
+87,Xero,buildability,Insufficient evidence in retrieved sources,https://developer.xero.com/documentation/guides/oauth2/overview/ | https://developer.xero.com
+88,Brex,credential_path,Insufficient evidence in retrieved sources,https://developer.brex.com/guides/authentication | https://developer.brex.com
+88,Brex,auth_methods,Insufficient evidence in retrieved sources,https://developer.brex.com/guides/authentication | https://developer.brex.com
+88,Brex,sandbox_access,Insufficient evidence in retrieved sources,https://developer.brex.com/guides/authentication | https://developer.brex.com
+88,Brex,production_access,Insufficient evidence in retrieved sources,https://developer.brex.com/guides/authentication | https://developer.brex.com
+88,Brex,api_type,Insufficient evidence in retrieved sources,https://developer.brex.com/guides/authentication | https://developer.brex.com
+88,Brex,existing_mcp,Insufficient evidence in retrieved sources,https://developer.brex.com/guides/authentication | https://developer.brex.com
+88,Brex,main_blocker,Insufficient evidence in retrieved sources,https://developer.brex.com/guides/authentication | https://developer.brex.com
+88,Brex,buildability,Insufficient evidence in retrieved sources,https://developer.brex.com/guides/authentication | https://developer.brex.com
+89,Ramp,one_liner,Insufficient evidence in retrieved sources,https://docs.ramp.com/developer-api/v1/authorization | https://docs.ramp.com
+89,Ramp,credential_path,Insufficient evidence in retrieved sources,https://docs.ramp.com/developer-api/v1/authorization | https://docs.ramp.com
+89,Ramp,auth_methods,Insufficient evidence in retrieved sources,https://docs.ramp.com/developer-api/v1/authorization | https://docs.ramp.com
+89,Ramp,sandbox_access,Insufficient evidence in retrieved sources,https://docs.ramp.com/developer-api/v1/authorization | https://docs.ramp.com
+89,Ramp,production_access,Insufficient evidence in retrieved sources,https://docs.ramp.com/developer-api/v1/authorization | https://docs.ramp.com
+89,Ramp,api_type,Insufficient evidence in retrieved sources,https://docs.ramp.com/developer-api/v1/authorization | https://docs.ramp.com
+89,Ramp,api_breadth,Insufficient evidence in retrieved sources,https://docs.ramp.com/developer-api/v1/authorization | https://docs.ramp.com
+89,Ramp,existing_mcp,Insufficient evidence in retrieved sources,https://docs.ramp.com/developer-api/v1/authorization | https://docs.ramp.com
+89,Ramp,main_blocker,Insufficient evidence in retrieved sources,https://docs.ramp.com/developer-api/v1/authorization | https://docs.ramp.com
+89,Ramp,buildability,Insufficient evidence in retrieved sources,https://docs.ramp.com/developer-api/v1/authorization | https://docs.ramp.com
+90,PitchBook,one_liner,Insufficient evidence in retrieved sources,https://pitchbook.com
+90,PitchBook,credential_path,Insufficient evidence in retrieved sources,https://pitchbook.com
+90,PitchBook,auth_methods,Insufficient evidence in retrieved sources,https://pitchbook.com
+90,PitchBook,sandbox_access,Insufficient evidence in retrieved sources,https://pitchbook.com
+90,PitchBook,production_access,Insufficient evidence in retrieved sources,https://pitchbook.com
+90,PitchBook,api_type,Insufficient evidence in retrieved sources,https://pitchbook.com
+90,PitchBook,api_breadth,Insufficient evidence in retrieved sources,https://pitchbook.com
+90,PitchBook,existing_mcp,Insufficient evidence in retrieved sources,https://pitchbook.com
+90,PitchBook,main_blocker,Insufficient evidence in retrieved sources,https://pitchbook.com
+90,PitchBook,buildability,Insufficient evidence in retrieved sources,https://pitchbook.com
+91,NotebookLM,one_liner,Insufficient evidence in retrieved sources,https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks | https://cloud.google.com/ai/gemini
+91,NotebookLM,credential_path,Insufficient evidence in retrieved sources,https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks | https://cloud.google.com/ai/gemini
+91,NotebookLM,sandbox_access,Insufficient evidence in retrieved sources,https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks | https://cloud.google.com/ai/gemini
+91,NotebookLM,production_access,Insufficient evidence in retrieved sources,https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks | https://cloud.google.com/ai/gemini
+91,NotebookLM,api_type,Insufficient evidence in retrieved sources,https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks | https://cloud.google.com/ai/gemini
+91,NotebookLM,api_breadth,Insufficient evidence in retrieved sources,https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks | https://cloud.google.com/ai/gemini
+91,NotebookLM,existing_mcp,Insufficient evidence in retrieved sources,https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks | https://cloud.google.com/ai/gemini
+91,NotebookLM,main_blocker,Insufficient evidence in retrieved sources,https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks | https://cloud.google.com/ai/gemini
+91,NotebookLM,buildability,Insufficient evidence in retrieved sources,https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks | https://cloud.google.com/ai/gemini
+92,Otter AI,one_liner,Insufficient evidence in retrieved sources,https://otter.ai/mcp | https://help.otter.ai/hc/en-us
+92,Otter AI,credential_path,Insufficient evidence in retrieved sources,https://otter.ai/mcp | https://help.otter.ai/hc/en-us
+92,Otter AI,auth_methods,Insufficient evidence in retrieved sources,https://otter.ai/mcp | https://help.otter.ai/hc/en-us
+92,Otter AI,sandbox_access,Insufficient evidence in retrieved sources,https://otter.ai/mcp | https://help.otter.ai/hc/en-us
+92,Otter AI,production_access,Insufficient evidence in retrieved sources,https://otter.ai/mcp | https://help.otter.ai/hc/en-us
+92,Otter AI,api_type,Insufficient evidence in retrieved sources,https://otter.ai/mcp | https://help.otter.ai/hc/en-us
+92,Otter AI,api_breadth,Insufficient evidence in retrieved sources,https://otter.ai/mcp | https://help.otter.ai/hc/en-us
+92,Otter AI,existing_mcp,Insufficient evidence in retrieved sources,https://otter.ai/mcp | https://help.otter.ai/hc/en-us
+92,Otter AI,main_blocker,Insufficient evidence in retrieved sources,https://otter.ai/mcp | https://help.otter.ai/hc/en-us
+92,Otter AI,buildability,Insufficient evidence in retrieved sources,https://otter.ai/mcp | https://help.otter.ai/hc/en-us
+93,Fathom,one_liner,Insufficient evidence in retrieved sources,https://developers.fathom.ai | https://www.fathom.ai/
+93,Fathom,credential_path,Insufficient evidence in retrieved sources,https://developers.fathom.ai | https://www.fathom.ai/
+93,Fathom,sandbox_access,Insufficient evidence in retrieved sources,https://developers.fathom.ai | https://www.fathom.ai/
+93,Fathom,production_access,Insufficient evidence in retrieved sources,https://developers.fathom.ai | https://www.fathom.ai/
+93,Fathom,api_type,Insufficient evidence in retrieved sources,https://developers.fathom.ai | https://www.fathom.ai/
+93,Fathom,api_breadth,Insufficient evidence in retrieved sources,https://developers.fathom.ai | https://www.fathom.ai/
+93,Fathom,existing_mcp,Insufficient evidence in retrieved sources,https://developers.fathom.ai | https://www.fathom.ai/
+93,Fathom,main_blocker,Insufficient evidence in retrieved sources,https://developers.fathom.ai | https://www.fathom.ai/
+93,Fathom,buildability,Insufficient evidence in retrieved sources,https://developers.fathom.ai | https://www.fathom.ai/
+94,Consensus,one_liner,Insufficient evidence in retrieved sources,https://consensus.app/home/api/ | https://consensus.app
+94,Consensus,credential_path,Insufficient evidence in retrieved sources,https://consensus.app/home/api/ | https://consensus.app
+94,Consensus,auth_methods,Insufficient evidence in retrieved sources,https://consensus.app/home/api/ | https://consensus.app
+94,Consensus,sandbox_access,Insufficient evidence in retrieved sources,https://consensus.app/home/api/ | https://consensus.app
+94,Consensus,production_access,Insufficient evidence in retrieved sources,https://consensus.app/home/api/ | https://consensus.app
+94,Consensus,api_type,Insufficient evidence in retrieved sources,https://consensus.app/home/api/ | https://consensus.app
+94,Consensus,api_breadth,Insufficient evidence in retrieved sources,https://consensus.app/home/api/ | https://consensus.app
+94,Consensus,existing_mcp,Insufficient evidence in retrieved sources,https://consensus.app/home/api/ | https://consensus.app
+94,Consensus,main_blocker,Insufficient evidence in retrieved sources,https://consensus.app/home/api/ | https://consensus.app
+94,Consensus,buildability,Insufficient evidence in retrieved sources,https://consensus.app/home/api/ | https://consensus.app
+95,Reducto,credential_path,Insufficient evidence in retrieved sources,https://docs.reducto.ai | https://reducto.ai | https://docs.reducto.ai/api-reference/api/sections/parse/operations/parse | https://docs.reducto.ai/mcp-server
+95,Reducto,sandbox_access,Insufficient evidence in retrieved sources,https://docs.reducto.ai | https://reducto.ai | https://docs.reducto.ai/api-reference/api/sections/parse/operations/parse | https://docs.reducto.ai/mcp-server
+95,Reducto,production_access,Insufficient evidence in retrieved sources,https://docs.reducto.ai | https://reducto.ai | https://docs.reducto.ai/api-reference/api/sections/parse/operations/parse | https://docs.reducto.ai/mcp-server
+95,Reducto,api_type,Insufficient evidence in retrieved sources,https://docs.reducto.ai | https://reducto.ai | https://docs.reducto.ai/api-reference/api/sections/parse/operations/parse | https://docs.reducto.ai/mcp-server
+95,Reducto,api_breadth,Insufficient evidence in retrieved sources,https://docs.reducto.ai | https://reducto.ai | https://docs.reducto.ai/api-reference/api/sections/parse/operations/parse | https://docs.reducto.ai/mcp-server
+95,Reducto,existing_mcp,Insufficient evidence in retrieved sources,https://docs.reducto.ai | https://reducto.ai | https://docs.reducto.ai/api-reference/api/sections/parse/operations/parse | https://docs.reducto.ai/mcp-server
+95,Reducto,main_blocker,Insufficient evidence in retrieved sources,https://docs.reducto.ai | https://reducto.ai | https://docs.reducto.ai/api-reference/api/sections/parse/operations/parse | https://docs.reducto.ai/mcp-server
+95,Reducto,buildability,Insufficient evidence in retrieved sources,https://docs.reducto.ai | https://reducto.ai | https://docs.reducto.ai/api-reference/api/sections/parse/operations/parse | https://docs.reducto.ai/mcp-server
+96,Devin,sandbox_access,Insufficient evidence in retrieved sources,https://docs.devin.ai/work-with-devin/devin-mcp | https://docs.devin.ai/get-started/devin-intro | https://docs.devin.ai/api-reference/authentication
+96,Devin,production_access,Insufficient evidence in retrieved sources,https://docs.devin.ai/work-with-devin/devin-mcp | https://docs.devin.ai/get-started/devin-intro | https://docs.devin.ai/api-reference/authentication
+96,Devin,api_type,Insufficient evidence in retrieved sources,https://docs.devin.ai/work-with-devin/devin-mcp | https://docs.devin.ai/get-started/devin-intro | https://docs.devin.ai/api-reference/authentication
+96,Devin,api_breadth,Insufficient evidence in retrieved sources,https://docs.devin.ai/work-with-devin/devin-mcp | https://docs.devin.ai/get-started/devin-intro | https://docs.devin.ai/api-reference/authentication
+96,Devin,main_blocker,Insufficient evidence in retrieved sources,https://docs.devin.ai/work-with-devin/devin-mcp | https://docs.devin.ai/get-started/devin-intro | https://docs.devin.ai/api-reference/authentication
+96,Devin,buildability,Insufficient evidence in retrieved sources,https://docs.devin.ai/work-with-devin/devin-mcp | https://docs.devin.ai/get-started/devin-intro | https://docs.devin.ai/api-reference/authentication
+97,higgsfield,one_liner,Insufficient evidence in retrieved sources,https://higgsfield.ai/cli
+97,higgsfield,credential_path,Insufficient evidence in retrieved sources,https://higgsfield.ai/cli
+97,higgsfield,sandbox_access,Insufficient evidence in retrieved sources,https://higgsfield.ai/cli
+97,higgsfield,production_access,Insufficient evidence in retrieved sources,https://higgsfield.ai/cli
+97,higgsfield,api_type,Insufficient evidence in retrieved sources,https://higgsfield.ai/cli
+97,higgsfield,api_breadth,Insufficient evidence in retrieved sources,https://higgsfield.ai/cli
+97,higgsfield,existing_mcp,Insufficient evidence in retrieved sources,https://higgsfield.ai/cli
+97,higgsfield,main_blocker,Insufficient evidence in retrieved sources,https://higgsfield.ai/cli
+97,higgsfield,buildability,Insufficient evidence in retrieved sources,https://higgsfield.ai/cli
+98,Mermaid CLI,one_liner,Insufficient evidence in retrieved sources,https://raw.githubusercontent.com/mermaid-js/mermaid-cli/master/README.md | https://github.com/mermaid-js/mermaid-cli
+98,Mermaid CLI,credential_path,Insufficient evidence in retrieved sources,https://raw.githubusercontent.com/mermaid-js/mermaid-cli/master/README.md | https://github.com/mermaid-js/mermaid-cli
+98,Mermaid CLI,auth_methods,Insufficient evidence in retrieved sources,https://raw.githubusercontent.com/mermaid-js/mermaid-cli/master/README.md | https://github.com/mermaid-js/mermaid-cli
+98,Mermaid CLI,sandbox_access,Insufficient evidence in retrieved sources,https://raw.githubusercontent.com/mermaid-js/mermaid-cli/master/README.md | https://github.com/mermaid-js/mermaid-cli
+98,Mermaid CLI,production_access,Insufficient evidence in retrieved sources,https://raw.githubusercontent.com/mermaid-js/mermaid-cli/master/README.md | https://github.com/mermaid-js/mermaid-cli
+98,Mermaid CLI,api_breadth,Insufficient evidence in retrieved sources,https://raw.githubusercontent.com/mermaid-js/mermaid-cli/master/README.md | https://github.com/mermaid-js/mermaid-cli
+98,Mermaid CLI,existing_mcp,Insufficient evidence in retrieved sources,https://raw.githubusercontent.com/mermaid-js/mermaid-cli/master/README.md | https://github.com/mermaid-js/mermaid-cli
+99,YouTube Transcript,one_liner,Insufficient evidence in retrieved sources,https://transcriptapi.com/docs/ | https://transcriptapi.com
+99,YouTube Transcript,credential_path,Insufficient evidence in retrieved sources,https://transcriptapi.com/docs/ | https://transcriptapi.com
+99,YouTube Transcript,sandbox_access,Insufficient evidence in retrieved sources,https://transcriptapi.com/docs/ | https://transcriptapi.com
+99,YouTube Transcript,api_breadth,Insufficient evidence in retrieved sources,https://transcriptapi.com/docs/ | https://transcriptapi.com
+99,YouTube Transcript,existing_mcp,Insufficient evidence in retrieved sources,https://transcriptapi.com/docs/ | https://transcriptapi.com
+99,YouTube Transcript,main_blocker,Insufficient evidence in retrieved sources,https://transcriptapi.com/docs/ | https://transcriptapi.com
+100,Grain,one_liner,Insufficient evidence in retrieved sources,https://grain.com | https://developers.grain.com
+100,Grain,credential_path,Insufficient evidence in retrieved sources,https://grain.com | https://developers.grain.com
+100,Grain,sandbox_access,Insufficient evidence in retrieved sources,https://grain.com | https://developers.grain.com
+100,Grain,production_access,Insufficient evidence in retrieved sources,https://grain.com | https://developers.grain.com
+100,Grain,api_type,Insufficient evidence in retrieved sources,https://grain.com | https://developers.grain.com
+100,Grain,api_breadth,Insufficient evidence in retrieved sources,https://grain.com | https://developers.grain.com
+100,Grain,existing_mcp,Insufficient evidence in retrieved sources,https://grain.com | https://developers.grain.com
+100,Grain,main_blocker,Insufficient evidence in retrieved sources,https://grain.com | https://developers.grain.com
+100,Grain,buildability,Insufficient evidence in retrieved sources,https://grain.com | https://developers.grain.com

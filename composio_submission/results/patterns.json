@@ -1,0 +1,105 @@
+{
+  "credential_path": {
+    "unresolved": 92,
+    "account_settings": 5,
+    "admin_issued": 2,
+    "bot_registration": 1
+  },
+  "auth_methods": {
+    "api_key": 41,
+    "oauth2": 35,
+    "bearer_token": 35,
+    "unresolved": 28,
+    "basic": 16,
+    "personal_token": 9,
+    "jwt": 4,
+    "bot_token": 3,
+    "hmac": 1
+  },
+  "sandbox_access": {
+    "unresolved": 97,
+    "free_sandbox": 2,
+    "self_serve_free": 1
+  },
+  "production_access": {
+    "unresolved": 88,
+    "admin_approval": 4,
+    "self_serve_trial": 3,
+    "vendor_approval": 2,
+    "self_serve_free": 2,
+    "paid_plan_required": 1
+  },
+  "api_type": {
+    "unresolved": 66,
+    "rest": 28,
+    "graphql": 4,
+    "cli": 2,
+    "http_api": 1
+  },
+  "api_breadth": {
+    "unresolved": 87,
+    "broad": 10,
+    "narrow": 2,
+    "medium": 1
+  },
+  "existing_mcp": {
+    "unresolved": 89,
+    "official": 11
+  },
+  "main_blocker": {
+    "unresolved": 91,
+    "admin_approval": 4,
+    "app_review": 2,
+    "not_an_api_product": 2,
+    "paid_plan": 1
+  },
+  "buildability": {
+    "unresolved": 88,
+    "ready_with_effort": 5,
+    "ready_now": 3,
+    "blocked_needs_outreach": 2,
+    "skill_or_cli": 2
+  },
+  "categories": {
+    "AI, Research and Media-native": {
+      "unresolved": 9,
+      "self_serve_trial": 1
+    },
+    "CRM and Sales": {
+      "unresolved": 10
+    },
+    "Communications and Messaging": {
+      "unresolved": 10
+    },
+    "Data, SEO and Scraping": {
+      "unresolved": 6,
+      "self_serve_free": 2,
+      "self_serve_trial": 1,
+      "paid_plan_required": 1
+    },
+    "Developer, Infra and Data platforms": {
+      "unresolved": 9,
+      "admin_approval": 1
+    },
+    "Ecommerce": {
+      "unresolved": 10
+    },
+    "Finance and Fintech": {
+      "unresolved": 9,
+      "vendor_approval": 1
+    },
+    "Marketing, Ads, Email and Social": {
+      "unresolved": 8,
+      "vendor_approval": 1,
+      "admin_approval": 1
+    },
+    "Productivity and Project Management": {
+      "unresolved": 10
+    },
+    "Support and Helpdesk": {
+      "unresolved": 7,
+      "admin_approval": 2,
+      "self_serve_trial": 1
+    }
+  }
+}

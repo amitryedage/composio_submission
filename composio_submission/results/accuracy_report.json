@@ -1,0 +1,170 @@
+{
+  "sample": [
+    5,
+    7,
+    14,
+    17,
+    24,
+    28,
+    36,
+    37,
+    44,
+    48,
+    53,
+    58,
+    66,
+    68,
+    71,
+    78,
+    85,
+    89,
+    95,
+    96
+  ],
+  "checks": [
+    {
+      "id": "5",
+      "field": "api_type",
+      "expected": "rest",
+      "quote": "REST and GraphQL APIs generated from your workspace schema.",
+      "url": "https://docs.twenty.com/developers/extend/api",
+      "outcomes": {
+        "baseline": false,
+        "grounded": false,
+        "verified": false,
+        "final": false
+      }
+    },
+    {
+      "id": "7",
+      "field": "auth_methods",
+      "expected": "oauth2",
+      "quote": "The Zoho CRM API uses the OAuth 2.0 protocol for authentication.",
+      "url": "https://www.zoho.com/crm/developer/docs/api/v8/oauth-overview.html",
+      "outcomes": {
+        "baseline": true,
+        "grounded": true,
+        "verified": true,
+        "final": true
+      }
+    },
+    {
+      "id": "14",
+      "field": "auth_methods",
+      "expected": "bearer_token",
+      "quote": "The Core API uses Bearer tokens to authenticate its user.",
+      "url": "https://dev.frontapp.com/docs/authentication",
+      "outcomes": {
+        "baseline": true,
+        "grounded": true,
+        "verified": true,
+        "final": true
+      }
+    },
+    {
+      "id": "17",
+      "field": "auth_methods",
+      "expected": "api_key",
+      "quote": "Create a machine user and an API key",
+      "url": "https://www.plain.com/docs/graphql/authentication",
+      "outcomes": {
+        "baseline": true,
+        "grounded": true,
+        "verified": true,
+        "final": true
+      }
+    },
+    {
+      "id": "37",
+      "field": "auth_methods",
+      "expected": "api_key",
+      "quote": "generate a new key under the \"Public API keys\" section",
+      "url": "https://developer.systeme.io/reference/api",
+      "outcomes": {
+        "baseline": true,
+        "grounded": true,
+        "verified": true,
+        "final": true
+      }
+    },
+    {
+      "id": "36",
+      "field": "auth_methods",
+      "expected": "api_key",
+      "quote": "If you do not use an API key for your requests",
+      "url": "https://developers.klaviyo.com/en/docs/authenticate_",
+      "outcomes": {
+        "baseline": true,
+        "grounded": true,
+        "verified": true,
+        "final": true
+      }
+    },
+    {
+      "id": "53",
+      "field": "production_access",
+      "expected": "paid_plan_required",
+      "quote": "Ahrefs API is available on eligible paid plans.",
+      "url": "https://docs.ahrefs.com/en/api/docs/introduction",
+      "outcomes": {
+        "baseline": false,
+        "grounded": false,
+        "verified": false,
+        "final": true
+      }
+    },
+    {
+      "id": "68",
+      "field": "auth_methods",
+      "expected": "oauth2",
+      "quote": "Service account access tokens (OAuth 2.0)",
+      "url": "https://www.mongodb.com/docs/atlas/configure-api-access/",
+      "outcomes": {
+        "baseline": true,
+        "grounded": true,
+        "verified": true,
+        "final": true
+      }
+    },
+    {
+      "id": "71",
+      "field": "auth_methods",
+      "expected": "personal_token",
+      "quote": "personal access tokens use a user-scoped static token",
+      "url": "https://developers.notion.com/guides/authorization/overview",
+      "outcomes": {
+        "baseline": true,
+        "grounded": true,
+        "verified": true,
+        "final": true
+      }
+    },
+    {
+      "id": "78",
+      "field": "api_type",
+      "expected": "rest",
+      "quote": "The Superhuman Docs REST API is designed to be straightforward to use.",
+      "url": "https://docs.superhuman.com/developers/apis/v1",
+      "outcomes": {
+        "baseline": true,
+        "grounded": true,
+        "verified": true,
+        "final": true
+      }
+    },
+    {
+      "id": "96",
+      "field": "existing_mcp",
+      "expected": "official",
+      "quote": "Set up the official Devin MCP server",
+      "url": "https://docs.devin.ai/work-with-devin/devin-mcp",
+      "outcomes": {
+        "baseline": true,
+        "grounded": true,
+        "verified": true,
+        "final": true
+      }
+    }
+  ],
+  "human": []
+}

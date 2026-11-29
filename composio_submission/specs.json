@@ -1,0 +1,54 @@
+{
+  "75": {
+    "url": "https://api.apis.guru/v2/specs/asana.com/1.0/openapi.json",
+    "catalog_id": "asana.com"
+  },
+  "74": {
+    "url": "https://api.apis.guru/v2/specs/atlassian.com/jira/1001.0.0-SNAPSHOT/openapi.json",
+    "catalog_id": "atlassian.com:jira"
+  },
+  "88": {
+    "url": "https://api.apis.guru/v2/specs/brex.io/2021.12/openapi.json",
+    "catalog_id": "brex.io"
+  },
+  "77": {
+    "url": "https://api.apis.guru/v2/specs/clickup.com/1.0.0/openapi.json",
+    "catalog_id": "clickup.com"
+  },
+  "61": {
+    "url": "https://api.apis.guru/v2/specs/github.com/api.github.com.2022-11-28/1.1.4/openapi.json",
+    "catalog_id": "github.com:api.github.com.2022-11-28"
+  },
+  "63": {
+    "url": "https://api.apis.guru/v2/specs/netlify.com/2.15.0/swagger.json",
+    "catalog_id": "netlify.com"
+  },
+  "71": {
+    "url": "https://api.apis.guru/v2/specs/notion.com/1.0.0/openapi.json",
+    "catalog_id": "notion.com"
+  },
+  "82": {
+    "url": "https://api.apis.guru/v2/specs/plaid.com/2020-09-14_1.334.0/openapi.json",
+    "catalog_id": "plaid.com"
+  },
+  "40": {
+    "url": "https://api.apis.guru/v2/specs/sendgrid.com/1.0.0/openapi.json",
+    "catalog_id": "sendgrid.com"
+  },
+  "81": {
+    "url": "https://api.apis.guru/v2/specs/stripe.com/2022-11-15/openapi.json",
+    "catalog_id": "stripe.com"
+  },
+  "22": {
+    "url": "https://api.apis.guru/v2/specs/twilio.com/api/1.42.0/openapi.json",
+    "catalog_id": "twilio.com:api"
+  },
+  "62": {
+    "url": "https://api.apis.guru/v2/specs/vercel.com/0.0.1/openapi.json",
+    "catalog_id": "vercel.com"
+  },
+  "87": {
+    "url": "https://api.apis.guru/v2/specs/xero.com/xero_accounting/2.9.4/openapi.json",
+    "catalog_id": "xero.com:xero_accounting"
+  }
+}

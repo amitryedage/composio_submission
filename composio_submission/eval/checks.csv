@@ -1,0 +1,12 @@
+id,field,expected,quote
+5,api_type,rest,REST and GraphQL APIs generated from your workspace schema.
+7,auth_methods,oauth2,The Zoho CRM API uses the OAuth 2.0 protocol for authentication.
+14,auth_methods,bearer_token,The Core API uses Bearer tokens to authenticate its user.
+17,auth_methods,api_key,Create a machine user and an API key
+37,auth_methods,api_key,generate a new key under the "Public API keys" section
+36,auth_methods,api_key,If you do not use an API key for your requests
+53,production_access,paid_plan_required,Ahrefs API is available on eligible paid plans.
+68,auth_methods,oauth2,Service account access tokens (OAuth 2.0)
+71,auth_methods,personal_token,personal access tokens use a user-scoped static token
+78,api_type,rest,The Superhuman Docs REST API is designed to be straightforward to use.
+96,existing_mcp,official,Set up the official Devin MCP server
